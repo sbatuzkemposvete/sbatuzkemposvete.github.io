@@ -483,33 +483,39 @@
   "days": 4,
   "actual": [
    {
-    "name": "Letenky Wizz Air",
+    "name": "Letenky Wizz Air (zaplaceno)",
     "cat": "Letenky",
     "amount": "3618",
     "cur": "CZK"
    },
    {
-    "name": "Aviva Living by Flat Manager, 3 noci",
+    "name": "Aviva Living by Flat Manager, 3 noci (zaplaceno)",
     "cat": "Ubytování",
     "amount": "3518",
     "cur": "CZK"
    },
    {
-    "name": "Jídlo",
+    "name": "Jídlo, 1 000 Kč na osobu a den",
     "cat": "Jídlo a pití",
-    "amount": "5600",
+    "amount": "8000",
     "cur": "CZK"
    },
    {
-    "name": "Bojana, taxi, metro",
+    "name": "MHD a taxi, 500 Kč na osobu",
     "cat": "Doprava",
-    "amount": "1100",
+    "amount": "1000",
     "cur": "CZK"
    },
    {
-    "name": "Bojana, muzeum, vstupy",
+    "name": "Vstupy a atrakce, 1 000 Kč na osobu",
     "cat": "Atrakce a vstupy",
-    "amount": "600",
+    "amount": "2000",
+    "cur": "CZK"
+   },
+   {
+    "name": "Suvenýry a ostatní, 500 Kč na osobu",
+    "cat": "Ostatní",
+    "amount": "1000",
     "cur": "CZK"
    }
   ]
