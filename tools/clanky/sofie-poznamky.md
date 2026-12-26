@@ -1,0 +1,6 @@
+# Sofie 2026 – poznámky na článek (od Maruš, průběžně)
+- 26. 12.: let 1 h 40 min, v pohodě; neprší, trochu větší zima než doma.
+- Přistání u mini Terminálu 1, shuttle na T2 hned před halou, jezdí každou půlhodinu.
+- Metro z T2: všude cedule, platba mobilem 0,80 €.
+- Zapomněli jsme se podívat na vícedenní jízdenku (pak zjištěno: karta má denní strop 2 €, takže nevadí).
+- Večer na trh u NDK: chtěli jsme jít 20 min pěšky, Maruš navigovala a došli jsme úplně na druhou stranu. Pak viděla „přímou“ tramvaj, ale až v metru jí došlo, že je to tramvaj, ne metro 🤦 Nakonec metro Opalčenska → M2 → přestup Serdika II → NDK.

@@ -12,7 +12,7 @@
    "date": "So 26. 12. 2026",
    "title": "Přílet, bulvár Vitoša a trh u NDK",
    "stay": "Aviva Living by Flat Manager (apartmán), Sofie",
-   "intro": "V 15:55 přistáváme a metrem M2 jsme za zhruba 20 minut v centru, jízdenka stojí 0,80 €. Hodíme věci do apartmánu a vyrazíme dolů po bulváru Vitoša, hlavní pěší třídě s kavárnami a výhledem na hory, až k NDK, kde je vánoční trh.",
+   "intro": "Přistáli jsme v 15:55 u Terminálu 1, shuttlem přejeli na T2 a modrou linkou metra M2 jeli do centra (0,80 €, platba mobilem). Večer jsme vyrazili na vánoční trh u NDK. Plán byl dojít pěšky, ale moje navigace nás zavedla úplně na druhou stranu, takže jsme nakonec jeli metrem: ze stanice Opalčenska linkou M2, přestup na Serdice II a dál ke stanici Národní palác kultury.",
    "places": [
     {
      "name": "Letiště Sofie",
@@ -44,6 +44,17 @@
      ]
     },
     {
+     "name": "Stanice metra Opalčenska",
+     "cat": "Doprava",
+     "time": "",
+     "desc": "Naše stanice u apartmánu. Odsud se jede linkou M2 do centra, na Serdice II je přestup.",
+     "fee": "0,80 € jízda",
+     "tip": "Tramvaj, která vypadá na mapě „přímo“, není metro. Ověřeno vlastní hlavou.",
+     "web": "",
+     "lat": 42.6994,
+     "lng": 23.3077
+    },
+    {
      "name": "Bulvár Vitoša",
      "cat": "Město",
      "time": "",
@@ -68,7 +79,7 @@
    ],
    "routes": [
     {
-     "label": "Z letiště metrem na bulvár Vitoša",
+     "label": "Z letiště metrem do centra",
      "stops": [
       0,
       1
@@ -76,12 +87,12 @@
      "mode": "transit"
     },
     {
-     "label": "Pěšky z bulváru Vitoša k trhu u NDK",
+     "label": "Metrem z Opalčenské k NDK (přestup Serdika II)",
      "stops": [
       1,
-      2
+      3
      ],
-     "mode": "walk"
+     "mode": "transit"
     }
    ]
   },
