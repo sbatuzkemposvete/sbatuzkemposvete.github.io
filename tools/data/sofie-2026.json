@@ -551,17 +551,82 @@
    },
    {
     "id": "dqqhjo1r",
-    "name": "Sbalit",
+    "name": "Co máme s sebou",
     "items": [
      {
-      "id": "0njodpg4",
-      "text": "Teplé oblečení na zimu v horách",
-      "done": false
+      "id": "ridoxvic",
+      "text": "4 trička (2× termo)",
+      "done": true
      },
      {
-      "id": "avzktfx0",
-      "text": "Věci se vejdou do 40 × 30 × 20 cm",
-      "done": false
+      "id": "gvcjjiyc",
+      "text": "Svetr",
+      "done": true
+     },
+     {
+      "id": "auborihw",
+      "text": "Džíny",
+      "done": true
+     },
+     {
+      "id": "smvcoohf",
+      "text": "Dlouhé ponožky 5×",
+      "done": true
+     },
+     {
+      "id": "tcbgpafe",
+      "text": "Spodní prádlo",
+      "done": true
+     },
+     {
+      "id": "fcufhzil",
+      "text": "Termo kalhoty",
+      "done": true
+     },
+     {
+      "id": "mfnkarmj",
+      "text": "Sportovnější boty",
+      "done": true
+     },
+     {
+      "id": "ffdsxhjv",
+      "text": "Bunda",
+      "done": true
+     },
+     {
+      "id": "sujbfnbv",
+      "text": "Čepice",
+      "done": true
+     },
+     {
+      "id": "wynbvddj",
+      "text": "Ibalgin",
+      "done": true
+     },
+     {
+      "id": "trvymqpc",
+      "text": "Powerbanka",
+      "done": true
+     },
+     {
+      "id": "wqbrajom",
+      "text": "Nabíječky",
+      "done": true
+     },
+     {
+      "id": "ubmvgpdw",
+      "text": "Tablet",
+      "done": true
+     },
+     {
+      "id": "elkxatkk",
+      "text": "Hodinky",
+      "done": true
+     },
+     {
+      "id": "ibflbwox",
+      "text": "Pas a hotovost",
+      "done": true
      }
     ]
    }
