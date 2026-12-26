@@ -139,64 +139,53 @@
   {
    "label": "Den 2",
    "date": "Ne 27. 12. 2026",
-   "title": "Bojana a zasněžená Vitoša",
+   "title": "Bojana, lesní jezírko a Dragalevci",
    "stay": "Aviva Living by Flat Manager (apartmán), Sofie",
-   "intro": "Neděle patří horám. Ráno Boltem k Bojanskému kostelu, pak metrem na konečnou Vitoša a autobusem 66 nahoru k chatě Aleko, kam jezdí hlavně o víkendech. Nahoře se projdeme kolem Aleka a hotelu Moreni podle počasí a sil, na Černý vrch je to dvě hodiny jedním směrem, takže to necháme na jindy. Zpátky klidně přes Dragalevský klášter. Večer už jen pohodová procházka po centru.",
+   "intro": "Neděle patří lesu pod Vitošou. Metrem M2 na konečnou Vitoša a autobusem 64 k Bojanskému kostelu. Odtud pěšky značenou stezkou bukovým lesem nahoru k Bojanskému jezeru a dál po úbočí až k Dragalevskému klášteru, zhruba 6 km a kolem 150 m převýšení. K vodopádu nejdeme: je to přes 400 m nahoru a v zimě tam bývá led. Od kláštera zpět do města autobusem k metru Vitoša. Večer pohodová procházka po centru.",
    "places": [
     {
      "name": "Bojanský kostel",
      "cat": "Památka",
-     "time": "",
+     "time": "10:00",
      "desc": "Nenápadný cihlový kostelík pod Vitošou, uvnitř ale fresky ze 13. století, kvůli kterým je na seznamu UNESCO. Dovnitř se chodí po malých skupinkách na pár minut a fotit se nesmí.",
      "fee": "asi €6",
-     "tip": "V zimě 9:00–17:30, lístky jen na místě, přijet hned ráno",
+     "tip": "Bus 64 od metra Vitoša. Otevírá v 9:30, lístky jen na místě.",
      "web": "",
-     "lat": 42.6447,
-     "lng": 23.2667
+     "lat": 42.6446,
+     "lng": 23.2662
     },
     {
-     "name": "Metro Vitoša → bus 66",
-     "cat": "Doprava",
-     "time": "",
-     "desc": "",
-     "fee": "",
-     "tip": "Bus 66 jezdí hlavně o víkendech, jízdenka 0,80 €. Jízdní řád ověřit předem.",
-     "web": "",
-     "lat": 42.6615,
-     "lng": 23.3022
-    },
-    {
-     "name": "Chata Aleko a hotel Moreni",
+     "name": "Bojanské jezero",
      "cat": "Příroda",
-     "time": "",
-     "desc": "Konečná autobusu a centrum zimního střediska. Po pár minutách chůze je člověk nad lesem a za dobrého počasí vidí celou Sofii dole v kotlině.",
-     "fee": "",
-     "tip": "Teplé boty, rukavice, čaj do termosky",
+     "time": "11:15",
+     "desc": "Malé klidné jezírko v bukovém lese nad Bojanou, spíš mokřad než jezero. V zimě bývá zamrzlé a v mlze vypadá až pohádkově.",
+     "fee": "zdarma",
+     "tip": "Od kostela pozvolna do kopce po značené stezce. Sportovní boty, může být bláto nebo led.",
      "web": "",
-     "lat": 42.5807,
-     "lng": 23.2913
+     "lat": 42.6358,
+     "lng": 23.2693
     },
     {
      "name": "Dragalevský klášter",
      "cat": "Památka",
-     "time": "",
-     "desc": "Malý klášter ze 14. století schovaný v lese na úpatí Vitoši.",
-     "fee": "",
-     "tip": "Autobus 68 z metra Vitoša",
+     "time": "13:00",
+     "desc": "Malý klášter ze 14. století schovaný v lese na úpatí Vitoši, dnes v něm žijí jeptišky.",
+     "fee": "zdarma",
+     "tip": "Otevřeno 8:00–17:00. Zpátky autobusem 68 k metru Vitoša.",
      "web": "",
-     "lat": 42.6203,
-     "lng": 23.3053
+     "lat": 42.6196,
+     "lng": 23.299
     }
    ],
    "routes": [
     {
-     "label": "Trasa v Google Mapách: Bojana → Vitoša → Dragalevci (MHD / Bolt)",
+     "label": "Pěšky: Bojanský kostel → Bojanské jezero → Dragalevský klášter",
      "stops": [
       0,
       1,
-      2,
-      3
-     ]
+      2
+     ],
+     "mode": "walk"
     }
    ]
   },
