@@ -141,7 +141,7 @@
    "date": "Ne 27. 12. 2026",
    "title": "Bojana, jezírko, Dragalevci a večerní centrum",
    "stay": "Aviva Living by Flat Manager (apartmán), Sofie",
-   "intro": "Ráno metrem M2 na Vitošu a autobusem 64 k Bojanskému kostelu. Pak pěšky lesem k Bojanskému jezeru a dál k Dragalevskému klášteru. Od kláštera jsme jeli autobusem 66 zpátky k metru Vitoša a v obchoďáku u stanice si dali pozdní oběd a zahřáli se. Večer metrem do centra na Serdiku a procházka po nasvícených památkách: Serdika, mešita, lázně, Largo, Sveta Nedelja, Ruský kostel, divadlo, sv. Sofie a Alexandr Něvský. Domů metrem ze stanice Sofijská univerzita (SU Sv. Kliment Ochridski), kousek od Něvského.",
+   "intro": "Ráno metrem M2 na Vitošu a autobusem 64 k Bojanskému kostelu. Pak pěšky lesem k Bojanskému jezeru a dál k Dragalevskému klášteru. Od kláštera jsme jeli autobusem 66 zpátky k metru Vitoša a v obchoďáku u stanice si dali pozdní oběd a zahřáli se. Večer metrem do centra na Serdiku a procházka po nasvícených památkách: Serdika a socha sv. Sofie, nejdřív Sveta Nedelja (zavírá v 18), rotunda, mešita, Centrální tržnice, lázně, Ruský kostel, divadlo, sv. Sofie a Alexandr Něvský. Domů metrem ze stanice Sofijská univerzita (SU Sv. Kliment Ochridski), kousek od Něvského.",
    "places": [
     {
      "name": "Bojanský kostel",
@@ -218,31 +218,31 @@
      "web": "",
      "lat": 42.6977,
      "lng": 23.3222,
-     "story": "Pod centrem leží římské město Serdika, předchůdce dnešní Sofie. Za Římanů tu město vzkvétalo od 1. do 6. století. Na vykopávky narazili v letech 2010–2012 při stavbě stanice metra Serdika II.\n\nV dubnu 2016 se otevřel komplex „Antická Serdika“. Pracovalo na něm asi 100 archeologů a pět architektů. Najdete tu dlážděné římské ulice, šest velkých budov a pozdně středověký kostel. Část je pod skleněnými kopulemi na náměstí Nezávislosti, další část je podzemní, přímo pod bulvárem. Ve stanici Serdika II jsou místo reklam vitríny s archeologickými nálezy, tak se cestou z metra rozhlédněte.\n\nKonstantin Veliký prý o Serdice říkal „Serdika je můj Řím!“. Naproti stojí na sloupu socha sv. Sofie se sovou (moudrost) a vavřínovým věncem. Postavili ji v roce 2000 na místě, kde do konce komunismu stál Lenin."
+     "story": "Pod centrem leží římské město Serdika, předchůdce dnešní Sofie. Za Římanů tu město vzkvétalo od 1. do 6. století. Na vykopávky narazili v letech 2010–2012 při stavbě stanice metra Serdika II.\n\nV dubnu 2016 se otevřel komplex „Antická Serdika“. Pracovalo na něm asi 100 archeologů a pět architektů. Najdete tu dlážděné římské ulice, šest velkých budov a pozdně středověký kostel. Část je pod skleněnými kopulemi na náměstí Nezávislosti, další část je podzemní, přímo pod bulvárem. Ve stanici Serdika II jsou místo reklam vitríny s archeologickými nálezy, tak se cestou z metra rozhlédněte.\n\nKonstantin Veliký prý o Serdice říkal „Serdika je můj Řím!“."
     },
     {
-     "name": "Mešita Banja Baši",
+     "name": "Socha sv. Sofie",
      "cat": "Památka",
      "time": "",
-     "desc": "Osmanská mešita z 16. století, která slouží věřícím dodnes.",
-     "fee": "",
-     "tip": "",
+     "desc": "Pozlacená socha patronky města na vysokém sloupu nad náměstím Nezávislosti.",
+     "fee": "zdarma",
+     "tip": "Přímo nad stanicí metra Serdika, nejlíp je vidět od Larga.",
      "web": "",
-     "lat": 42.6996,
-     "lng": 23.3226,
-     "story": "Jediná dnes fungující mešita v Sofii, kdysi jich tu za Osmanů bylo kolem sedmdesáti. Postavili ji v letech 1566–1567 a připisuje se Mimaru Sinanovi, nejslavnějšímu osmanskému architektovi (stavěl i v Edirne a Istanbulu). Atribuce ale není stoprocentně ověřená.\n\nNázev znamená „mnoho lázní“: stála přímo u horkých pramenů a vedle tureckých lázní. Zbytky původních lázní odkryli archeologové v letech 2003–2004. Kupole má vnitřní průměr 15 metrů. Mešita, Sveta Nedelja a synagoga stojí pár set metrů od sebe a Sofijané tomu říkají „trojúhelník náboženské tolerance“."
+     "lat": 42.6973,
+     "lng": 23.3221,
+     "story": "Sv. Sofie stojí na sloupu od roku 2000, a to na místě, kde do konce komunismu stála socha Lenina. V jedné ruce drží sovu jako symbol moudrosti a ve druhé vavřínový věnec."
     },
     {
-     "name": "Centrální minerální lázně a pítka",
+     "name": "Katedrála Sveta Nedelja",
      "cat": "Památka",
      "time": "",
-     "desc": "Budova bývalých městských lázní s pruhovanou fasádou, dnes Muzeum Sofie. Před ní z pítek teče teplá minerální voda, místní si ji nosí v kanystrech.",
+     "desc": "Velká pravoslavná katedrála na začátku bulváru Vitoša, uvnitř celá pomalovaná.",
      "fee": "",
-     "tip": "",
+     "tip": "Otevřeno do 18:00, tak sem jděte jako první.",
      "web": "",
-     "lat": 42.6992,
-     "lng": 23.324,
-     "story": "U horkých pramenů tu bylo posvátné místo už u Thráků v 6.–5. století př. n. l. a lázně tu měli i Římané. Dnešní žlutočervená budova, která vypadá spíš jako chrám, se otevřela 1. května 1913 na místě starých osmanských lázní a městu sloužila jako veřejné lázně až do konce 80. let. Od roku 2015 je v ní Muzeum dějin Sofie, které vypráví příběh města od Serdiky po dnešek.\n\nPřed budovou je park s kohoutky, ze kterých teče horká minerální voda. Místní tu stojí ve frontách s velkými lahvemi, aby si ji odnesli domů. Pozor, voda je opravdu horká! Na rohu náměstí je ještě vystavená malá středověká turecká lázeň."
+     "lat": 42.6968,
+     "lng": 23.3211,
+     "story": "Kostel stojí na náměstí, které je srdcem města už od římských dob. Na tomhle místě stál chrám už v 10. století a od 18. století je to katedrála sofijského biskupa. Uvnitř jsou ostatky srbského krále Štěpána Milutina, které se sem dostaly po staletích stěhování.\n\nNejtemnější kapitola: 16. dubna 1925 tu komunisté při pohřbu odpálili bombu, aby zabili cara Borise III. Car přežil, ale zemřelo přes 120 lidí, mezi nimi většina ministrů. Byl to nejkrvavější atentát v bulharských dějinách. Po útoku kostel znovu postavili do dnešní podoby. Uvnitř stojí za pohled vyřezávaný ikonostas z roku 1865 a zvony, které výbuch přežily. Na náměstí bývají svatby i křtiny."
     },
     {
      "name": "Largo a rotunda sv. Jiří",
@@ -257,16 +257,40 @@
      "story": "Largo je soubor tří obrovských budov ve stalinistickém stylu, postavených v letech 1949–1956. V čele stojí bývalý Dům komunistické strany, který dřív zdobila rudá pěticípá hvězda. Dnes ho používá parlament a bývalé ministerstvo elektrifikace je dnes Úřad prezidenta. Pod Largem jsou pod skleněnými kopulemi vidět římské ruiny.\n\nVe dvoře za Úřadem prezidenta (u hotelu Sofia Balkan) se ukrývá malá cihlová rotunda sv. Jiří. Postavili ji na začátku 4. století jako římské lázně, později se z ní stal kostel a považuje se za nejstarší stavbu v Sofii. Uvnitř je pět vrstev fresek z 10.–14. století. Nejkrásnější je tvář anděla z 10. století. Je to funkční kostel, návštěvníci jsou vítaní."
     },
     {
-     "name": "Katedrála Sveta Nedelja",
+     "name": "Mešita Banja Baši",
      "cat": "Památka",
      "time": "",
-     "desc": "Velká pravoslavná katedrála na začátku bulváru Vitoša, uvnitř celá pomalovaná.",
+     "desc": "Osmanská mešita z 16. století, která slouží věřícím dodnes.",
      "fee": "",
      "tip": "",
      "web": "",
-     "lat": 42.6968,
-     "lng": 23.3211,
-     "story": "Kostel stojí na náměstí, které je srdcem města už od římských dob. Na tomhle místě stál chrám už v 10. století a od 18. století je to katedrála sofijského biskupa. Uvnitř jsou ostatky srbského krále Štěpána Milutina, které se sem dostaly po staletích stěhování.\n\nNejtemnější kapitola: 16. dubna 1925 tu komunisté při pohřbu odpálili bombu, aby zabili cara Borise III. Car přežil, ale zemřelo přes 120 lidí, mezi nimi většina ministrů. Byl to nejkrvavější atentát v bulharských dějinách. Po útoku kostel znovu postavili do dnešní podoby. Uvnitř stojí za pohled vyřezávaný ikonostas z roku 1865 a zvony, které výbuch přežily. Na náměstí bývají svatby i křtiny."
+     "lat": 42.6996,
+     "lng": 23.3226,
+     "story": "Jediná dnes fungující mešita v Sofii, kdysi jich tu za Osmanů bylo kolem sedmdesáti. Postavili ji v letech 1566–1567 a připisuje se Mimaru Sinanovi, nejslavnějšímu osmanskému architektovi (stavěl i v Edirne a Istanbulu). Atribuce ale není stoprocentně ověřená.\n\nNázev znamená „mnoho lázní“: stála přímo u horkých pramenů a vedle tureckých lázní. Zbytky původních lázní odkryli archeologové v letech 2003–2004. Kupole má vnitřní průměr 15 metrů. Mešita, Sveta Nedelja a synagoga stojí pár set metrů od sebe a Sofijané tomu říkají „trojúhelník náboženské tolerance“."
+    },
+    {
+     "name": "Centrální tržnice (Centralni Hali)",
+     "cat": "Jídlo",
+     "time": "",
+     "desc": "Krytá tržnice přes ulici od mešity, uvnitř stánky s jídlem, kavárny a obchůdky.",
+     "fee": "zdarma",
+     "tip": "Otevřeno do 22:00. V suterénu jsou vidět římské vykopávky a dá se tu zkusit virtuální realita.",
+     "web": "",
+     "lat": 42.7003,
+     "lng": 23.3221,
+     "story": "Velká historizující budova s věžičkami stojí přímo naproti mešitě Banja Baši a minerálním lázním, takže tvoří jeden z nejhezčích koutů centra. Uvnitř se dá v teple najíst nebo koupit něco na cestu a v suterénu narazíte na další kus římské Serdiky."
+    },
+    {
+     "name": "Centrální minerální lázně a pítka",
+     "cat": "Památka",
+     "time": "",
+     "desc": "Budova bývalých městských lázní s pruhovanou fasádou, dnes Muzeum Sofie. Před ní z pítek teče teplá minerální voda, místní si ji nosí v kanystrech.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 42.6992,
+     "lng": 23.324,
+     "story": "U horkých pramenů tu bylo posvátné místo už u Thráků v 6.–5. století př. n. l. a lázně tu měli i Římané. Dnešní žlutočervená budova, která vypadá spíš jako chrám, se otevřela 1. května 1913 na místě starých osmanských lázní a městu sloužila jako veřejné lázně až do konce 80. let. Od roku 2015 je v ní Muzeum dějin Sofie, které vypráví příběh města od Serdiky po dnešek.\n\nPřed budovou je park s kohoutky, ze kterých teče horká minerální voda. Místní tu stojí ve frontách s velkými lahvemi, aby si ji odnesli domů. Pozor, voda je opravdu horká! Na rohu náměstí je ještě vystavená malá středověká turecká lázeň."
     },
     {
      "name": "Ruský kostel sv. Mikuláše",
@@ -328,7 +352,7 @@
      "mode": "walk"
     },
     {
-     "label": "Večer pěšky: Serdika → mešita → Largo → Sveta Nedelja → Něvský",
+     "label": "Večer 1. část: Serdika → sv. Sofie → Sveta Nedelja → rotunda → mešita → tržnice → lázně",
      "stops": [
       4,
       5,
@@ -336,9 +360,18 @@
       7,
       8,
       9,
+      10
+     ],
+     "mode": "walk"
+    },
+    {
+     "label": "Večer 2. část: lázně → Ruský kostel → divadlo → sv. Sofie → Něvský",
+     "stops": [
       10,
       11,
-      12
+      12,
+      13,
+      14
      ],
      "mode": "walk"
     }
@@ -374,7 +407,7 @@
      "lng": 23.3205
     },
     {
-     "name": "Ženský trh a Centrální hala",
+     "name": "Ženský trh",
      "cat": "Jídlo",
      "time": "",
      "desc": "Tržnice s ovocem, sýry, nakládanou zeleninou a levným jídlem. O kus dál stojí Centrální hala z roku 1911.",
