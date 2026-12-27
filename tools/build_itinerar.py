@@ -60,7 +60,8 @@ for i, day in enumerate(days):
         if p.get("fee"): meta.append(f'<span class="fee">Vstup: {E(p["fee"])}</span>')
         if p.get("time"): meta.append(f'<span>{E(p["time"])}</span>')
         tip = f'<p class="tip"><b>Tip:</b> {linkify(p["tip"])}</p>' if p.get("tip") else ""
-        desc = paras(p.get("desc"))
+        desc = f'<div class="pdesc">{paras(p.get("desc"))}</div>' if p.get("desc") else ""
+        story = (f'<div class="story"><b>Co vidět a vědět</b>{paras(p["story"])}</div>' if p.get("story") else "")
         phs = p.get("photos") or []
         gal = ""
         if phs:
@@ -69,7 +70,7 @@ for i, day in enumerate(days):
                 f'<img src="{E(x["u"])}?width=700" alt="{E(p["name"])}" loading="lazy" decoding="async"></button>' for x in phs[:4]) + "</div>"
         items.append(
             f'<li><div class="ph"><h4>{E(p["name"])}</h4><span class="cat">{E(p.get("cat",""))}</span></div>'
-            f'{desc}{tip}{gal}{"<div class=meta>"+"".join(meta)+"</div>" if meta else ""}</li>')
+            f'{desc}{story}{tip}{gal}{"<div class=meta>"+"".join(meta)+"</div>" if meta else ""}</li>')
     rts = ""
     if day.get("routes"):
         MODE = {"walk": "!3e2", "transit": "!3e3", "car": "!3e0"}
@@ -116,7 +117,7 @@ page = f'''<!DOCTYPE html>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Allura&family=Montserrat:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
-<link rel="stylesheet" href="/assets/style.css?v=20261226c">
+<link rel="stylesheet" href="/assets/style.css?v=20261227a">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -182,6 +183,8 @@ page = f'''<!DOCTYPE html>
  <div class="itin-grid">
   <nav class="toc" aria-label="Dny"><span class="hand">Po dnech</span>{toc}</nav>
   <div class="days">
+   <div class="modebar noprint" role="group" aria-label="Způsob zobrazení"><button type="button" data-mode="short">Stručně: kam, kdy, čím</button><button type="button" data-mode="long">S povídáním: co vidět</button></div>
+   <script>(function(){{var m='short';try{{m=localStorage.getItem('itMode')||'short'}}catch(e){{}}function set(x){{document.body.classList.toggle('mode-short',x==='short');document.querySelectorAll('.modebar button').forEach(function(b){{b.classList.toggle('on',b.dataset.mode===x)}});try{{localStorage.setItem('itMode',x)}}catch(e){{}}}}document.querySelectorAll('.modebar button').forEach(function(b){{b.onclick=function(){{set(b.dataset.mode)}}}});set(m);}})();</script>
    {"".join(day_html)}
   </div>
  </div>
