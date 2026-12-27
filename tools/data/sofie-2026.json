@@ -218,7 +218,7 @@
      "web": "",
      "lat": 42.6977,
      "lng": 23.3222,
-     "story": "Pod náměstím leží zbytky římského města Serdika, předchůdce dnešní Sofie. Část vykopávek je přímo u stanice metra Serdika a v podchodu, takže je vidíte cestou z metra zadarmo."
+     "story": "Pod centrem leží římské město Serdika, předchůdce dnešní Sofie. Za Římanů tu město vzkvétalo od 1. do 6. století. Na vykopávky narazili v letech 2010–2012 při stavbě stanice metra Serdika II.\n\nV dubnu 2016 se otevřel komplex „Antická Serdika“. Pracovalo na něm asi 100 archeologů a pět architektů. Najdete tu dlážděné římské ulice, šest velkých budov a pozdně středověký kostel. Část je pod skleněnými kopulemi na náměstí Nezávislosti, další část je podzemní, přímo pod bulvárem. Ve stanici Serdika II jsou místo reklam vitríny s archeologickými nálezy, tak se cestou z metra rozhlédněte.\n\nKonstantin Veliký prý o Serdice říkal „Serdika je můj Řím!“. Naproti stojí na sloupu socha sv. Sofie se sovou (moudrost) a vavřínovým věncem. Postavili ji v roce 2000 na místě, kde do konce komunismu stál Lenin."
     },
     {
      "name": "Mešita Banja Baši",
@@ -230,7 +230,7 @@
      "web": "",
      "lat": 42.6996,
      "lng": 23.3226,
-     "story": "Jediná dnes fungující mešita v Sofii. Dokončili ji v roce 1566, za osmanské vlády, a návrh se připisuje slavnému architektovi Mimaru Sinanovi (to ale není úplně jisté). Název znamená „mnoho lázní“, protože hned vedle stávaly turecké lázně. Kupole má vnitřní průměr 15 metrů."
+     "story": "Jediná dnes fungující mešita v Sofii, kdysi jich tu za Osmanů bylo kolem sedmdesáti. Postavili ji v letech 1566–1567 a připisuje se Mimaru Sinanovi, nejslavnějšímu osmanskému architektovi (stavěl i v Edirne a Istanbulu). Atribuce ale není stoprocentně ověřená.\n\nNázev znamená „mnoho lázní“: stála přímo u horkých pramenů a vedle tureckých lázní. Zbytky původních lázní odkryli archeologové v letech 2003–2004. Kupole má vnitřní průměr 15 metrů. Mešita, Sveta Nedelja a synagoga stojí pár set metrů od sebe a Sofijané tomu říkají „trojúhelník náboženské tolerance“."
     },
     {
      "name": "Centrální minerální lázně a pítka",
@@ -242,7 +242,7 @@
      "web": "",
      "lat": 42.6992,
      "lng": 23.324,
-     "story": "Žlutočervená budova, která vypadá spíš jako chrám, jsou bývalé městské lázně. Otevřely se 1. května 1913 na místě starých osmanských lázní a sloužily do konce 80. let; dnes je v nich Muzeum dějin Sofie. Před budovou jsou kohoutky s horkou minerální vodou, kam si místní chodí s velkými lahvemi. Teplou vodu si můžete natočit taky."
+     "story": "U horkých pramenů tu bylo posvátné místo už u Thráků v 6.–5. století př. n. l. a lázně tu měli i Římané. Dnešní žlutočervená budova, která vypadá spíš jako chrám, se otevřela 1. května 1913 na místě starých osmanských lázní a městu sloužila jako veřejné lázně až do konce 80. let. Od roku 2015 je v ní Muzeum dějin Sofie, které vypráví příběh města od Serdiky po dnešek.\n\nPřed budovou je park s kohoutky, ze kterých teče horká minerální voda. Místní tu stojí ve frontách s velkými lahvemi, aby si ji odnesli domů. Pozor, voda je opravdu horká! Na rohu náměstí je ještě vystavená malá středověká turecká lázeň."
     },
     {
      "name": "Largo a rotunda sv. Jiří",
@@ -254,7 +254,7 @@
      "web": "",
      "lat": 42.6976,
      "lng": 23.3236,
-     "story": "Na Largu stojí tři mohutné budovy z 50. let (bývalé sídlo komunistické strany, vláda a prezidentský úřad) a mezi nimi zbytky Serdiky. Ve dvoře za prezidentským úřadem je schovaná malá cihlová rotunda sv. Jiří ze začátku 4. století, nejstarší stavba v Sofii. Původně to byly římské lázně, pak kostel; uvnitř jsou fresky z 10.–14. století."
+     "story": "Largo je soubor tří obrovských budov ve stalinistickém stylu, postavených v letech 1949–1956. V čele stojí bývalý Dům komunistické strany, který dřív zdobila rudá pěticípá hvězda. Dnes ho používá parlament a bývalé ministerstvo elektrifikace je dnes Úřad prezidenta. Pod Largem jsou pod skleněnými kopulemi vidět římské ruiny.\n\nVe dvoře za Úřadem prezidenta (u hotelu Sofia Balkan) se ukrývá malá cihlová rotunda sv. Jiří. Postavili ji na začátku 4. století jako římské lázně, později se z ní stal kostel a považuje se za nejstarší stavbu v Sofii. Uvnitř je pět vrstev fresek z 10.–14. století. Nejkrásnější je tvář anděla z 10. století. Je to funkční kostel, návštěvníci jsou vítaní."
     },
     {
      "name": "Katedrála Sveta Nedelja",
@@ -266,7 +266,7 @@
      "web": "",
      "lat": 42.6968,
      "lng": 23.3211,
-     "story": "Velký kostel s kupolí uprostřed stejnojmenného náměstí, kde bylo centrum města už za Římanů. Má smutnou historii: 16. dubna 1925 tu komunisté odpálili bombu při pohřbu, kterým chtěli zabít cara Borise III. Car přežil, ale zemřelo přes 120 lidí. Po útoku kostel opravili do dnešní podoby."
+     "story": "Kostel stojí na náměstí, které je srdcem města už od římských dob. Na tomhle místě stál chrám už v 10. století a od 18. století je to katedrála sofijského biskupa. Uvnitř jsou ostatky srbského krále Štěpána Milutina, které se sem dostaly po staletích stěhování.\n\nNejtemnější kapitola: 16. dubna 1925 tu komunisté při pohřbu odpálili bombu, aby zabili cara Borise III. Car přežil, ale zemřelo přes 120 lidí, mezi nimi většina ministrů. Byl to nejkrvavější atentát v bulharských dějinách. Po útoku kostel znovu postavili do dnešní podoby. Uvnitř stojí za pohled vyřezávaný ikonostas z roku 1865 a zvony, které výbuch přežily. Na náměstí bývají svatby i křtiny."
     },
     {
      "name": "Ruský kostel sv. Mikuláše",
@@ -278,7 +278,7 @@
      "web": "",
      "lat": 42.695,
      "lng": 23.3267,
-     "story": "Malý kostel s pěti zlatými kopulemi a zelenou střechou z majoliky, postavený v letech 1907–1914 pro ruskou komunitu v Sofii. Jmenuje se po sv. Mikuláši Divotvorci, patronovi cara Mikuláše II., který kostelu daroval zvony."
+     "story": "Malý, ale nejbarevnější kostel v Sofii: pět zlatých kopulí, zelená majolikovaná střecha a mozaiky na fasádě. Stavěli ho ruští dělníci v letech 1907–1914 pro ruskou komunitu ve městě, na místě mešity zbořené v roce 1882. Projekt navrhl petrohradský architekt Michail Preobraženskij ve stylu moskevských kostelů ze 17. století.\n\nJmenuje se po sv. Mikuláši Divotvorci, patronovi tehdejšího cara Mikuláše II., který kostelu daroval zvony. Interiér maloval tým Vasilije Perminova, stejný, který maloval Alexandra Něvského."
     },
     {
      "name": "Národní divadlo Ivana Vazova a Městský park",
@@ -290,7 +290,7 @@
      "web": "",
      "lat": 42.6941,
      "lng": 23.326,
-     "story": "Červenobílá budova s portikem je Národní divadlo, pojmenované po spisovateli Ivanu Vazovovi. Před ním je Městský park, v zimě vánočně nasvícený."
+     "story": "Největší a nejstarší bulharské divadlo. Soubor vznikl v roce 1904 a budovu navrhli vídeňští architekti Fellner a Helmer, autoři desítek divadel po celé Evropě. Otevřela se v roce 1907 a jako první se tu hrála Vazovova hra „Vyděděnci“.\n\nV roce 1923 budovu během slavnostního představení zničil požár, přežila jen hlavní fasáda. Znovu ji postavil v roce 1929 německý architekt Martin Dülfer. Divadlo nese jméno spisovatele Ivana Vazova (autor románu „Pod jhem“). Ten tu měl až do smrti vyhrazené místo ve druhé řadě, které je dodnes označené tabulkou „Místo Ivana Vazova“. Budova byla na bankovce 50 leva. Před divadlem je Městský park s fontánou."
     },
     {
      "name": "Kostel sv. Sofie",
@@ -302,7 +302,7 @@
      "web": "",
      "lat": 42.6965,
      "lng": 23.3315,
-     "story": "Podle tohohle kostela dostalo celé město jméno. Je jedním z nejstarších kostelů v Sofii a stojí na základech ještě starších kostelů z římské Serdiky. Nemá zvonici, zvon visí na stromě u vchodu. Hned vedle je Hrob neznámého vojína."
+     "story": "Podle tohohle kostela dostalo celé město jméno, a to v 15. století. Raně byzantská bazilika pochází ze 6. století a stojí na místě římského divadla a několika starších kostelů. Během staletí byla mešitou a dokonce i hasičskou zbrojnicí.\n\nPod podlahou je labyrint římských hrobek: kolem baziliky našli asi 50 hrobek a nejdůležitější z nich, hrobka Honoria z 5.–6. století, je vidět pod sklem před vchodem. Bazilika nemá zvonici. Na jižní straně leží bronzový lev, který hlídá Hrob neznámého vojína. Sem pokládají věnce zahraniční delegace."
     },
     {
      "name": "Katedrála Alexandra Něvského",
@@ -314,7 +314,7 @@
      "web": "",
      "lat": 42.6959,
      "lng": 23.3328,
-     "story": "Symbol Sofie a největší katedrála na Balkáně, vejde se do ní 5 000 lidí. Základní kámen položili v roce 1882, většina se postavila v letech 1904–1912. Je poděkováním ruským vojákům, kteří padli ve válce 1877–78, po níž se Bulharsko osvobodilo od Osmanů. Jmenuje se po ruském knížeti Alexandru Něvském ze 13. století. Večer jsou zlaté kopule krásně nasvícené."
+     "story": "Symbol Sofie i celého Bulharska a největší katedrála na Balkáně. Vejde se do ní 5 000 lidí a patří mezi 50 největších křesťanských kostelů na světě. O stavbě rozhodl parlament v roce 1880, základní kámen položili v roce 1882 na tehdy nejvyšším místě Sofie, ale většina se postavila až v letech 1904–1912. Vysvěcená byla v roce 1924.\n\nJe poděkováním asi 200 000 ruským vojákům, kteří padli ve válce 1877–78, po níž se Bulharsko osvobodilo od Osmanů. Jmenuje se po ruském knížeti Alexandru Něvském ze 13. století, nebeském patronovi cara Alexandra II., osvoboditele. Navrhl ji ruský architekt Alexandr Pomerancev v neobyzantském stylu. Zlatá hlavní kupole je vysoká 45 metrů a zvonice přes 50 metrů. Kolem hlavní kupole je zevnitř tenkými zlatými písmeny napsaný Otčenáš, tak se uvnitř podívejte nahoru."
     }
    ],
    "routes": [
