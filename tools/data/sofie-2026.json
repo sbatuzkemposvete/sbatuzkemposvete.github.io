@@ -139,9 +139,9 @@
   {
    "label": "Den 2",
    "date": "Ne 27. 12. 2026",
-   "title": "Bojana, lesní jezírko a Dragalevci",
+   "title": "Bojana, jezírko, Dragalevci a večerní centrum",
    "stay": "Aviva Living by Flat Manager (apartmán), Sofie",
-   "intro": "Neděle patří lesu pod Vitošou. Metrem M2 na konečnou Vitoša a autobusem 64 k Bojanskému kostelu. Odtud pěšky značenou stezkou bukovým lesem nahoru k Bojanskému jezeru a dál po úbočí až k Dragalevskému klášteru, zhruba 6 km a kolem 150 m převýšení. K vodopádu nejdeme: je to přes 400 m nahoru a v zimě tam bývá led. Od kláštera zpět do města autobusem k metru Vitoša. Večer pohodová procházka po centru.",
+   "intro": "Ráno metrem M2 na Vitošu a autobusem 64 k Bojanskému kostelu. Pak pěšky lesem k Bojanskému jezeru a dál k Dragalevskému klášteru. Od kláštera jsme jeli autobusem 66 zpátky k metru Vitoša a v obchoďáku u stanice si dali pozdní oběd a zahřáli se. Večer metrem do centra na Serdiku a procházka po nasvícených památkách: Serdika, mešita, lázně, Largo, Sveta Nedelja, Ruský kostel, divadlo, sv. Sofie a Alexandr Něvský. Domů metrem ze stanice Sofijská univerzita (SU Sv. Kliment Ochridski), kousek od Něvského.",
    "places": [
     {
      "name": "Bojanský kostel",
@@ -191,11 +191,130 @@
      "time": "13:00",
      "desc": "Malý klášter ze 14. století schovaný v lese na úpatí Vitoši, dnes v něm žijí jeptišky.",
      "fee": "zdarma",
-     "tip": "Otevřeno 8:00–17:00. Zpátky autobusem 68 k metru Vitoša.",
+     "tip": "Otevřeno 8:00–17:00. Zpátky autobusem 66 k metru Vitoša (ověřeno 27. 12.).",
      "web": "",
      "lat": 42.6196,
      "lng": 23.299,
      "story": "Klášter ze 14. století schovaný v lese na úpatí Vitoši. Z té doby pochází kostel i část fresek; rozšiřovali ho v letech 1818 a 1932. Na konci 19. století sem často jezdil Vasil Levski, bulharský národní hrdina, a klášter mu sloužil jako zázemí pro odbojovou činnost. Dnes v něm žijí jeptišky."
+    },
+    {
+     "name": "Pozdní oběd v obchoďáku u metra Vitoša",
+     "cat": "Jídlo",
+     "time": "14:30",
+     "desc": "Po procházce jsme se zahřáli a najedli v obchodním centru u stanice metra Vitoša.",
+     "fee": "",
+     "tip": "Dobré místo na zahřátí a záchod po výletě, metro M2 je hned vedle.",
+     "web": "",
+     "lat": 42.6615,
+     "lng": 23.3022
+    },
+    {
+     "name": "Římská Serdika",
+     "cat": "Památka",
+     "time": "",
+     "desc": "Zbytky antického města přímo mezi vládními budovami a ve vestibulu metra Serdika. Část je pod širým nebem, část pod náměstím.",
+     "fee": "zdarma",
+     "tip": "",
+     "web": "",
+     "lat": 42.6977,
+     "lng": 23.3222,
+     "story": "Pod náměstím leží zbytky římského města Serdika, předchůdce dnešní Sofie. Část vykopávek je přímo u stanice metra Serdika a v podchodu, takže je vidíte cestou z metra zadarmo."
+    },
+    {
+     "name": "Mešita Banja Baši",
+     "cat": "Památka",
+     "time": "",
+     "desc": "Osmanská mešita z 16. století, která slouží věřícím dodnes.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 42.6996,
+     "lng": 23.3226,
+     "story": "Jediná dnes fungující mešita v Sofii. Dokončili ji v roce 1566, za osmanské vlády, a návrh se připisuje slavnému architektovi Mimaru Sinanovi (to ale není úplně jisté). Název znamená „mnoho lázní“, protože hned vedle stávaly turecké lázně. Kupole má vnitřní průměr 15 metrů."
+    },
+    {
+     "name": "Centrální minerální lázně a pítka",
+     "cat": "Památka",
+     "time": "",
+     "desc": "Budova bývalých městských lázní s pruhovanou fasádou, dnes Muzeum Sofie. Před ní z pítek teče teplá minerální voda, místní si ji nosí v kanystrech.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 42.6992,
+     "lng": 23.324,
+     "story": "Žlutočervená budova, která vypadá spíš jako chrám, jsou bývalé městské lázně. Otevřely se 1. května 1913 na místě starých osmanských lázní a sloužily do konce 80. let; dnes je v nich Muzeum dějin Sofie. Před budovou jsou kohoutky s horkou minerální vodou, kam si místní chodí s velkými lahvemi. Teplou vodu si můžete natočit taky."
+    },
+    {
+     "name": "Largo a rotunda sv. Jiří",
+     "cat": "Památka",
+     "time": "",
+     "desc": "Tři mohutné budovy ze socialistických let kolem náměstí Nezávislosti. Za nimi, ve vnitrobloku mezi hotelem a prezidentským palácem, je schovaná cihlová rotunda ze 4. století, nejstarší stavba ve městě. Před palácem se mění stráž.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 42.6976,
+     "lng": 23.3236,
+     "story": "Na Largu stojí tři mohutné budovy z 50. let (bývalé sídlo komunistické strany, vláda a prezidentský úřad) a mezi nimi zbytky Serdiky. Ve dvoře za prezidentským úřadem je schovaná malá cihlová rotunda sv. Jiří ze začátku 4. století, nejstarší stavba v Sofii. Původně to byly římské lázně, pak kostel; uvnitř jsou fresky z 10.–14. století."
+    },
+    {
+     "name": "Katedrála Sveta Nedelja",
+     "cat": "Památka",
+     "time": "",
+     "desc": "Velká pravoslavná katedrála na začátku bulváru Vitoša, uvnitř celá pomalovaná.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 42.6968,
+     "lng": 23.3211,
+     "story": "Velký kostel s kupolí uprostřed stejnojmenného náměstí, kde bylo centrum města už za Římanů. Má smutnou historii: 16. dubna 1925 tu komunisté odpálili bombu při pohřbu, kterým chtěli zabít cara Borise III. Car přežil, ale zemřelo přes 120 lidí. Po útoku kostel opravili do dnešní podoby."
+    },
+    {
+     "name": "Ruský kostel sv. Mikuláše",
+     "cat": "Památka",
+     "time": "",
+     "desc": "Malý kostel se zlatými cibulovitými kopulemi, jeden z nejfotogeničtějších v Sofii.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 42.695,
+     "lng": 23.3267,
+     "story": "Malý kostel s pěti zlatými kopulemi a zelenou střechou z majoliky, postavený v letech 1907–1914 pro ruskou komunitu v Sofii. Jmenuje se po sv. Mikuláši Divotvorci, patronovi cara Mikuláše II., který kostelu daroval zvony."
+    },
+    {
+     "name": "Národní divadlo Ivana Vazova a Městský park",
+     "cat": "Město",
+     "time": "",
+     "desc": "Červenobílá budova divadla z roku 1907 s parkem a fontánou před ní.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 42.6941,
+     "lng": 23.326,
+     "story": "Červenobílá budova s portikem je Národní divadlo, pojmenované po spisovateli Ivanu Vazovovi. Před ním je Městský park, v zimě vánočně nasvícený."
+    },
+    {
+     "name": "Kostel sv. Sofie",
+     "cat": "Památka",
+     "time": "",
+     "desc": "Raně křesťanská bazilika, podle které dostalo město jméno. Pod ní jsou přístupné staré hroby.",
+     "fee": "",
+     "tip": "",
+     "web": "",
+     "lat": 42.6965,
+     "lng": 23.3315,
+     "story": "Podle tohohle kostela dostalo celé město jméno. Je jedním z nejstarších kostelů v Sofii a stojí na základech ještě starších kostelů z římské Serdiky. Nemá zvonici, zvon visí na stromě u vchodu. Hned vedle je Hrob neznámého vojína."
+    },
+    {
+     "name": "Katedrála Alexandra Něvského",
+     "cat": "Památka",
+     "time": "",
+     "desc": "Symbol Sofie se zlatými kupolemi, postavená na konci 19. století na památku ruských vojáků. Uvnitř je tma, svíčky a obrovské lustry.",
+     "fee": "zdarma",
+     "tip": "",
+     "web": "",
+     "lat": 42.6959,
+     "lng": 23.3328,
+     "story": "Symbol Sofie a největší katedrála na Balkáně, vejde se do ní 5 000 lidí. Základní kámen položili v roce 1882, většina se postavila v letech 1904–1912. Je poděkováním ruským vojákům, kteří padli ve válce 1877–78, po níž se Bulharsko osvobodilo od Osmanů. Jmenuje se po ruském knížeti Alexandru Něvském ze 13. století. Večer jsou zlaté kopule krásně nasvícené."
     }
    ],
    "routes": [
@@ -207,27 +326,31 @@
       2
      ],
      "mode": "walk"
+    },
+    {
+     "label": "Večer pěšky: Serdika → mešita → Largo → Sveta Nedelja → Něvský",
+     "stops": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ],
+     "mode": "walk"
     }
    ]
   },
   {
    "label": "Den 3",
    "date": "Po 28. 12. 2026",
-   "title": "Centrum pěšky a poslední večer na trhu",
+   "title": "Synagoga, trhy a poslední večer u NDK",
    "stay": "Aviva Living by Flat Manager (apartmán), Sofie",
-   "intro": "Celý den po svých, nic dalšího než boty nepotřebujeme. Sofie je kompaktní: římské vykopávky, pravoslavné chrámy, mešita, synagoga a katolická katedrála jsou pár minut od sebe. Kdo chce průvodce, free walking tour začíná u Justičního paláce, pondělní časy ověřit na freesofiatour.com. Večer naposledy na trh u NDK, 28. 12. je jeho poslední den.",
+   "intro": "Památky kolem Serdiky jsme prošli už v neděli večer, takže pondělí je volnější. Dopoledne katolická katedrála sv. Josefa a synagoga, pak Ženský trh a Centrální hala na jídlo. Odpoledne Přírodovědné muzeum (otevřeno i v pondělí) a kostel Sedmi svatých. Večer naposledy na vánoční trh u NDK, 28. 12. je jeho poslední den.",
    "places": [
-    {
-     "name": "Římská Serdika",
-     "cat": "Památka",
-     "time": "",
-     "desc": "Zbytky antického města přímo mezi vládními budovami a ve vestibulu metra Serdika. Část je pod širým nebem, část pod náměstím.",
-     "fee": "zdarma",
-     "tip": "",
-     "web": "",
-     "lat": 42.6977,
-     "lng": 23.3222
-    },
     {
      "name": "Katedrála sv. Josefa",
      "cat": "Památka",
@@ -238,28 +361,6 @@
      "web": "",
      "lat": 42.6986,
      "lng": 23.3206
-    },
-    {
-     "name": "Mešita Banja Baši",
-     "cat": "Památka",
-     "time": "",
-     "desc": "Osmanská mešita z 16. století, která slouží věřícím dodnes.",
-     "fee": "",
-     "tip": "",
-     "web": "",
-     "lat": 42.6996,
-     "lng": 23.3226
-    },
-    {
-     "name": "Centrální minerální lázně a pítka",
-     "cat": "Památka",
-     "time": "",
-     "desc": "Budova bývalých městských lázní s pruhovanou fasádou, dnes Muzeum Sofie. Před ní z pítek teče teplá minerální voda, místní si ji nosí v kanystrech.",
-     "fee": "",
-     "tip": "",
-     "web": "",
-     "lat": 42.6992,
-     "lng": 23.324
     },
     {
      "name": "Synagoga",
@@ -284,39 +385,6 @@
      "lng": 23.3195
     },
     {
-     "name": "Katedrála Sveta Nedelja",
-     "cat": "Památka",
-     "time": "",
-     "desc": "Velká pravoslavná katedrála na začátku bulváru Vitoša, uvnitř celá pomalovaná.",
-     "fee": "",
-     "tip": "",
-     "web": "",
-     "lat": 42.6968,
-     "lng": 23.3211
-    },
-    {
-     "name": "Largo a rotunda sv. Jiří",
-     "cat": "Památka",
-     "time": "",
-     "desc": "Tři mohutné budovy ze socialistických let kolem náměstí Nezávislosti. Za nimi, ve vnitrobloku mezi hotelem a prezidentským palácem, je schovaná cihlová rotunda ze 4. století, nejstarší stavba ve městě. Před palácem se mění stráž.",
-     "fee": "",
-     "tip": "",
-     "web": "",
-     "lat": 42.6976,
-     "lng": 23.3236
-    },
-    {
-     "name": "Ruský kostel sv. Mikuláše",
-     "cat": "Památka",
-     "time": "",
-     "desc": "Malý kostel se zlatými cibulovitými kopulemi, jeden z nejfotogeničtějších v Sofii.",
-     "fee": "",
-     "tip": "",
-     "web": "",
-     "lat": 42.695,
-     "lng": 23.3267
-    },
-    {
      "name": "Přírodovědné muzeum",
      "cat": "Muzeum",
      "time": "",
@@ -328,39 +396,6 @@
      "lng": 23.3285
     },
     {
-     "name": "Národní divadlo Ivana Vazova a Městský park",
-     "cat": "Město",
-     "time": "",
-     "desc": "Červenobílá budova divadla z roku 1907 s parkem a fontánou před ní.",
-     "fee": "",
-     "tip": "",
-     "web": "",
-     "lat": 42.6941,
-     "lng": 23.326
-    },
-    {
-     "name": "Kostel sv. Sofie",
-     "cat": "Památka",
-     "time": "",
-     "desc": "Raně křesťanská bazilika, podle které dostalo město jméno. Pod ní jsou přístupné staré hroby.",
-     "fee": "",
-     "tip": "",
-     "web": "",
-     "lat": 42.6965,
-     "lng": 23.3315
-    },
-    {
-     "name": "Katedrála Alexandra Něvského",
-     "cat": "Památka",
-     "time": "",
-     "desc": "Symbol Sofie se zlatými kupolemi, postavená na konci 19. století na památku ruských vojáků. Uvnitř je tma, svíčky a obrovské lustry.",
-     "fee": "zdarma",
-     "tip": "",
-     "web": "",
-     "lat": 42.6959,
-     "lng": 23.3328
-    },
-    {
      "name": "Kostel Sedmi svatých",
      "cat": "Památka",
      "time": "",
@@ -369,7 +404,8 @@
      "tip": "",
      "web": "",
      "lat": 42.6913,
-     "lng": 23.3291
+     "lng": 23.3291,
+     "story": "Kostel Sedmi svatých (Sveti Sedmochislenitsi) vznikl přestavbou osmanské Černé mešity. Je zasvěcený Cyrilovi, Metodějovi a jejich pěti žákům, kteří šířili slovanské písmo."
     },
     {
      "name": "Sofia Christmas Fest u NDK",
@@ -385,30 +421,14 @@
    ],
    "routes": [
     {
-     "label": "Trasa pěšky, 1. část: Serdika → rotunda sv. Jiří",
+     "label": "Pěšky: sv. Josef → synagoga → Ženský trh → muzeum → Sedmi svatých → NDK",
      "stops": [
       0,
       1,
-      4,
       2,
       3,
-      5,
-      6,
-      7
-     ],
-     "mode": "walk"
-    },
-    {
-     "label": "Trasa pěšky, 2. část: rotunda → Alexandr Něvský → NDK",
-     "stops": [
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14
+      4,
+      5
      ],
      "mode": "walk"
     }
