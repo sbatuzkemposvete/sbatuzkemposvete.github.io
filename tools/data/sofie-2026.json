@@ -149,10 +149,24 @@
      "time": "10:00",
      "desc": "Nenápadný cihlový kostelík pod Vitošou, uvnitř ale fresky ze 13. století, kvůli kterým je na seznamu UNESCO. Dovnitř se chodí po malých skupinkách na pár minut a fotit se nesmí.",
      "fee": "asi €6",
-     "tip": "Bus 64 od metra Vitoša. Otevírá v 9:30, lístky jen na místě.",
+     "tip": "Bus 64 od metra Vitoša. V zimě (1. 11.–31. 3.) otevřeno denně 9:00–17:30, lístky do 16:45 (podle cedule u vchodu, ověřeno 27. 12.).",
      "web": "",
      "lat": 42.6446,
-     "lng": 23.2662
+     "lng": 23.2662,
+     "photos": [
+      {
+       "u": "/assets/sofie/sof-bojana-1.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/sofie/sof-bojana-2.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/sofie/sof-bojana-3.jpg",
+       "o": "P"
+      }
+     ]
     },
     {
      "name": "Bojanské jezero",
