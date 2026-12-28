@@ -270,15 +270,25 @@
      ]
     },
     {
-     "name": "Pozdní oběd v obchoďáku u metra Vitoša",
+     "name": "Pozdní oběd v Oriental grilu (obchoďák u metra Vitoša)",
      "cat": "Jídlo",
      "time": "14:30",
-     "desc": "Po procházce jsme se zahřáli a najedli v obchodním centru u stanice metra Vitoša.",
+     "desc": "Po procházce jsme se zahřáli v obchodním centru u stanice metra Vitoša a dali si oběd v Oriental grilu. Bylo to spíš turecké jídlo: grilované maso na plackách, žlutá rýže, bulgur, nakládané červené zelí, pečená paprika a rajče. Tady je to všechno podobné.",
      "fee": "",
      "tip": "Dobré místo na zahřátí a záchod po výletě, metro M2 je hned vedle.",
      "web": "",
      "lat": 42.6615,
-     "lng": 23.3022
+     "lng": 23.3022,
+     "photos": [
+      {
+       "u": "/assets/sofie/sof-obed-1.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/sofie/sof-obed-2.jpg",
+       "o": "P"
+      }
+     ]
     },
     {
      "name": "Římská Serdika",
