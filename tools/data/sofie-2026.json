@@ -377,25 +377,17 @@
      ]
     },
     {
-     "name": "Largo a rotunda sv. Jiří",
+     "name": "Largo (bývalý Dům strany)",
      "cat": "Památka",
      "time": "",
      "desc": "Tři obří budovy z 50. let kolem náměstí. Uprostřed bývalý Dům komunistické strany, dnes s nápisem Народно събрание (parlament). Večer jsou fasády nasvícené a před nimi stojí malý kamenný kostelík sv. Petky. Ověřeno 27. 12.",
      "fee": "",
-     "tip": "Rotunda je schovaná ve dvoře za Úřadem prezidenta. Vchod je levým obloukem průjezdu, kde je závora: vypadá to, že se tam nesmí, ale pěšky se projít dá (ověřeno 28. 12., viz fotka).",
+     "tip": "Rotundu sv. Jiří schovanou ve dvoře za Úřadem prezidenta jsme ten večer nenašli, viz Den 3.",
      "web": "",
      "lat": 42.6976,
      "lng": 23.3236,
-     "story": "Largo je soubor tří obrovských budov ve stalinistickém stylu, postavených v letech 1949–1956. V čele stojí bývalý Dům komunistické strany, který dřív zdobila rudá pěticípá hvězda. Dnes ho používá parlament a bývalé ministerstvo elektrifikace je dnes Úřad prezidenta. Pod Largem jsou pod skleněnými kopulemi vidět římské ruiny.\n\nVe dvoře za Úřadem prezidenta (u hotelu Sofia Balkan) se ukrývá malá cihlová rotunda sv. Jiří. Postavili ji na začátku 4. století jako římské lázně, později se z ní stal kostel a považuje se za nejstarší stavbu v Sofii. Uvnitř je pět vrstev fresek z 10.–14. století. Nejkrásnější je tvář anděla z 10. století. Je to funkční kostel, návštěvníci jsou vítaní.",
+     "story": "Largo je soubor tří obrovských budov ve stalinistickém stylu, postavených v letech 1949–1956. V čele stojí bývalý Dům komunistické strany, který dřív zdobila rudá pěticípá hvězda. Dnes ho používá parlament a bývalé ministerstvo elektrifikace je dnes Úřad prezidenta. Pod Largem jsou pod skleněnými kopulemi vidět římské ruiny.",
      "photos": [
-      {
-       "u": "/assets/sofie/sof-rotunda-1.jpg",
-       "o": "P"
-      },
-      {
-       "u": "/assets/sofie/sof-rotunda-vchod.jpg",
-       "o": "P"
-      },
       {
        "u": "/assets/sofie/sof-largo-1.jpg",
        "o": "L"
@@ -544,9 +536,9 @@
   {
    "label": "Den 3",
    "date": "Po 28. 12. 2026",
-   "title": "Ruský kostel, Něvský, trhy a poslední večer u NDK",
+   "title": "Free tour: teplý pramen, skrytá rotunda, Něvský a univerzita",
    "stay": "Aviva Living by Flat Manager (apartmán), Sofie",
-   "intro": "Co jsme v neděli nestihli: Ruský kostel, Národní divadlo, kostel sv. Sofie a katedrála Alexandra Něvského, všechno kousek od sebe. Pak katolická katedrála sv. Josefa, Ženský trh, Přírodovědné muzeum (otevřeno i v pondělí) a kostel Sedmi svatých. Večer naposledy na vánoční trh u NDK, 28. 12. je jeho poslední den.",
+   "intro": "V 11:00 sraz u lvů před Justičním palácem na Free Sofia Tour. Bylo tam hodně lidí, anglické i španělské skupiny. První zastávka byla Sveta Nedelja, kterou jsme viděli už v neděli. Pak teplý pramen u lázní, podchod s římskými ruinami, Úřad prezidenta s čestnou stráží a konečně skrytá rotunda ve dvoře. Dál po žlutých kostkách kolem parlamentu, parkem s Trabantem k Ruskému kostelu, k bazilice sv. Sofie a na konec k Něvskému. Byla jsem hrozně vymrzlá. Po prohlídce ještě univerzita, pak Serdika, suvenýry v Kauflandu a těstoviny k obědu. Večer je posledním dnem vánoční trh u NDK.",
    "places": [
     {
      "name": "Justiční palác (sraz Free Sofia Tour)",
@@ -566,10 +558,117 @@
      ]
     },
     {
+     "name": "Pítko s teplou minerálkou u lázní",
+     "cat": "Zajímavost",
+     "time": "",
+     "desc": "Při free tour jsme se vrátili k minerálním lázním ze včerejška a všimli si, co jsme minule přehlédli: u zdi budovy je kamenná nádrž se zlatým zábradlím, ze které teče teplá minerální voda. Podle cedule má 46 °C a napít se z ní dá. Koupat se a mýt se tu nesmí. Ověřeno 28. 12.",
+     "fee": "zdarma",
+     "tip": "Voda je opravdu teplá, skoro horká. Místní si ji nosí v lahvích domů.",
+     "web": "",
+     "lat": 42.6989,
+     "lng": 23.3237,
+     "photos": [
+      {
+       "u": "/assets/sofie/sof-pramen-2.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/sofie/sof-pramen-5.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/sofie/sof-pramen-6.jpg",
+       "o": "P"
+      }
+     ],
+     "story": "Horké prameny jsou důvod, proč tu vůbec vzniklo město. Thrákové tu měli posvátné místo, Římané lázně a Osmané taky. Pruhovaná budova za pítkem jsou Centrální minerální lázně z roku 1913, dnes Muzeum dějin Sofie (víc v Den 2)."
+    },
+    {
+     "name": "Podchod s římskou Serdikou pod Largem",
+     "cat": "Památka",
+     "time": "",
+     "desc": "Vchodem na náměstí u Larga se schází dolů do podchodu, kde jsou pod skleněnými kopulemi odkryté římské zdi, sloupy a náhrobky. Mysleli jsme, že je to součást muzea, ale je to obyčejný podchod pod silnicí, volně přístupný, který vede až k metru Serdika. Ověřeno 28. 12.",
+     "fee": "zdarma",
+     "tip": "Nemusíte nikam kupovat lístek, prostě sejděte schody do podchodu.",
+     "web": "",
+     "lat": 42.6973,
+     "lng": 23.3228,
+     "photos": [
+      {
+       "u": "/assets/sofie/sof-podchod-1.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/sofie/sof-podchod-3.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/sofie/sof-podchod-4.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/sofie/sof-podchod-5.jpg",
+       "o": "L"
+      },
+      {
+       "u": "/assets/sofie/sof-podchod-8.jpg",
+       "o": "P"
+      }
+     ],
+     "story": "Patří ke komplexu „Antická Serdika“, který se otevřel v roce 2016 (víc u Římské Serdiky v Den 2). Ruiny našli při stavbě metra a místo aby je zasypali, nechali je přístupné přímo v podchodech mezi stanicí Serdika a Largem."
+    },
+    {
+     "name": "Úřad prezidenta a skrytá rotunda sv. Jiří",
+     "cat": "Památka",
+     "time": "",
+     "desc": "Před Úřadem prezidenta stojí čestná stráž v historických uniformách. Levým obloukem průjezdu se závorou se dá projít do vnitřního dvora. Tam mezi vysokými budovami stojí malá cihlová rotunda obklopená římskými ruinami. Dva dny jsme o ní věděli a pořád chodili kolem, a ani jednou jsme ji neviděli. Nenapadlo nás projít tou zavřenou bránou. Jedna paní na prohlídce říkala, že kdo by ji tady mezi baráky hledal, a měla pravdu. Ověřeno 28. 12.",
+     "fee": "zdarma",
+     "tip": "Vchod k rotundě je levým obloukem, kde je závora. Vypadá to, že se tam nesmí, ale pěšky se projít dá. Stráž se střídá každou hodinu pár minut před celou. Slavnostní výměna s hudbou bývá první středu v měsíci ve 12:00.",
+     "web": "",
+     "lat": 42.6969,
+     "lng": 23.3238,
+     "photos": [
+      {
+       "u": "/assets/sofie/sof-prezident-2.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/sofie/sof-prezident-1.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/sofie/sof-prezident-3.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/sofie/sof-rotunda-dvur.jpg",
+       "o": "P"
+      }
+     ],
+     "story": "Úřad prezidenta je jedna ze tří budov Larga z 50. let. Prezident tu skutečně úřaduje.\n\nVe dvoře za Úřadem prezidenta (u hotelu Sofia Balkan) se ukrývá malá cihlová rotunda sv. Jiří. Postavili ji na začátku 4. století jako římské lázně, později se z ní stal kostel a považuje se za nejstarší stavbu v Sofii. Uvnitř je pět vrstev fresek z 10.–14. století. Nejkrásnější je tvář anděla z 10. století. Je to funkční kostel, návštěvníci jsou vítaní."
+    },
+    {
+     "name": "Archeologické muzeum (zvenku)",
+     "cat": "Muzeum",
+     "time": "",
+     "desc": "Naproti Úřadu prezidenta, v kamenocihlové budově bývalé Velké mešity z 15. století. Před vchodem jsou vystavené římské náhrobky a sloupy, ty se dají prohlédnout zdarma. V pondělí v zimě zavřeno. Ověřeno 28. 12.",
+     "fee": "",
+     "tip": "Dovnitř se dá jít v úterý, viz Den 4.",
+     "web": "",
+     "lat": 42.6963,
+     "lng": 23.3246,
+     "photos": [
+      {
+       "u": "/assets/sofie/sof-archeo.jpg",
+       "o": "P"
+      }
+     ]
+    },
+    {
      "name": "Žluté dlažební kostky na bulváru Car Osvoboditel",
      "cat": "Zajímavost",
      "time": "",
-     "desc": "Celé náměstí před parlamentem a bulvár Car Osvoboditel jsou vydlážděné žlutými kostkami. Ověřeno 28. 12.",
+     "desc": "Celé náměstí před parlamentem a bulvár Car Osvoboditel jsou vydlážděné žlutými kostkami, v pozadí bývalý Dům strany na Largu. Ověřeno 28. 12.",
      "fee": "zdarma",
      "tip": "Nejvíc jich je mezi parlamentem, Něvským a bývalým královským palácem.",
      "web": "",
@@ -579,102 +678,141 @@
       {
        "u": "/assets/sofie/sof-zlute-kostky.jpg",
        "o": "P"
+      },
+      {
+       "u": "/assets/sofie/sof-parlament.jpg",
+       "o": "P"
       }
      ],
      "story": "Po osvobození v roce 1878 se Sofie stala hlavním městem a starosta Martin Todorov chtěl, aby nejdůležitější ulice vypadaly výjimečně. V letech 1907–1908 proto město dovezlo z Rakouska-Uherska (podle průvodců z Budapešti) zhruba 59 000 m² žlutých keramických kostek. Bulharsko tehdy neumělo takovou dlažbu vyrobit a nebyla levná. Kostky jsou z drceného vápence, který se pak vypaloval. Podle legendy byly svatebním darem pro knížete Ferdinanda od jeho habsburských příbuzných. Dnes jsou chráněné jako kulturní památka, nikdo už je nevyrábí a postupně se drolí. Bulharští vědci se proto snaží vyvinout jejich přesnou náhradu. Bulvár se jmenuje po ruském carovi Alexandru II., zvaném Osvoboditel."
     },
     {
+     "name": "Trabant v parku u bývalého carského paláce",
+     "cat": "Zajímavost",
+     "time": "",
+     "desc": "Cestou po žlutých kostkách jsme šli parkem za bývalým carským palácem (žlutá budova, dnes Národní galerie). V trávě stojí socha Trabantu, ze které vykukuje busta. Ověřeno 28. 12.",
+     "fee": "zdarma",
+     "tip": "",
+     "web": "",
+     "lat": 42.6958,
+     "lng": 23.3262,
+     "photos": [
+      {
+       "u": "/assets/sofie/sof-trabant-2.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/sofie/sof-trabant-1.jpg",
+       "o": "P"
+      }
+     ]
+    },
+    {
      "name": "Ruský kostel sv. Mikuláše",
      "cat": "Památka",
      "time": "",
-     "desc": "Malý kostel se zlatými cibulovitými kopulemi, jeden z nejfotogeničtějších v Sofii.",
+     "desc": "Malý kostel se zlatými cibulovitými kopulemi, jeden z nejfotogeničtějších v Sofii. Došli jsme k němu parkovou alejí s lavičkami. Ověřeno 28. 12.",
      "fee": "",
      "tip": "",
      "web": "",
      "lat": 42.695,
      "lng": 23.3267,
-     "story": "Malý, ale nejbarevnější kostel v Sofii: pět zlatých kopulí, zelená majolikovaná střecha a mozaiky na fasádě. Stavěli ho ruští dělníci v letech 1907–1914 pro ruskou komunitu ve městě, na místě mešity zbořené v roce 1882. Projekt navrhl petrohradský architekt Michail Preobraženskij ve stylu moskevských kostelů ze 17. století.\n\nJmenuje se po sv. Mikuláši Divotvorci, patronovi tehdejšího cara Mikuláše II., který kostelu daroval zvony. Interiér maloval tým Vasilije Perminova, stejný, který maloval Alexandra Něvského."
-    },
-    {
-     "name": "Národní divadlo Ivana Vazova a Městský park",
-     "cat": "Město",
-     "time": "",
-     "desc": "Červenobílá budova divadla z roku 1907 s parkem a fontánou před ní.",
-     "fee": "",
-     "tip": "",
-     "web": "",
-     "lat": 42.6941,
-     "lng": 23.326,
-     "story": "Největší a nejstarší bulharské divadlo. Soubor vznikl v roce 1904 a budovu navrhli vídeňští architekti Fellner a Helmer, autoři desítek divadel po celé Evropě. Otevřela se v roce 1907 a jako první se tu hrála Vazovova hra „Vyděděnci“.\n\nV roce 1923 budovu během slavnostního představení zničil požár, přežila jen hlavní fasáda. Znovu ji postavil v roce 1929 německý architekt Martin Dülfer. Divadlo nese jméno spisovatele Ivana Vazova (autor románu „Pod jhem“). Ten tu měl až do smrti vyhrazené místo ve druhé řadě, které je dodnes označené tabulkou „Místo Ivana Vazova“. Budova byla na bankovce 50 leva. Před divadlem je Městský park s fontánou."
+     "story": "Malý, ale nejbarevnější kostel v Sofii: pět zlatých kopulí, zelená majolikovaná střecha a mozaiky na fasádě. Stavěli ho ruští dělníci v letech 1907–1914 pro ruskou komunitu ve městě, na místě mešity zbořené v roce 1882. Projekt navrhl petrohradský architekt Michail Preobraženskij ve stylu moskevských kostelů ze 17. století.\n\nJmenuje se po sv. Mikuláši Divotvorci, patronovi tehdejšího cara Mikuláše II., který kostelu daroval zvony. Interiér maloval tým Vasilije Perminova, stejný, který maloval Alexandra Něvského.",
+     "photos": [
+      {
+       "u": "/assets/sofie/sof-rusky-1.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/sofie/sof-rusky-2.jpg",
+       "o": "P"
+      }
+     ]
     },
     {
      "name": "Kostel sv. Sofie",
      "cat": "Památka",
      "time": "",
-     "desc": "Raně křesťanská bazilika, podle které dostalo město jméno. Pod ní jsou přístupné staré hroby.",
+     "desc": "Raně křesťanská cihlová bazilika, podle které dostalo město jméno. Vedle ní leží bronzový lev u Hrobu neznámého vojína. Pod kostelem je podzemní muzeum s hroby. Ověřeno 28. 12.",
      "fee": "",
-     "tip": "",
+     "tip": "Podzemí (nekropole) má v zimě v pondělí zavřeno, my jsme narazili. Podle průvodců listopad–duben út–ne 10–17:30, vstup kolem 4 €. Do kostela samotného zdarma.",
      "web": "",
      "lat": 42.6965,
      "lng": 23.3315,
-     "story": "Podle tohohle kostela dostalo celé město jméno, a to v 15. století. Raně byzantská bazilika pochází ze 6. století a stojí na místě římského divadla a několika starších kostelů. Během staletí byla mešitou a dokonce i hasičskou zbrojnicí.\n\nPod podlahou je labyrint římských hrobek: kolem baziliky našli asi 50 hrobek a nejdůležitější z nich, hrobka Honoria z 5.–6. století, je vidět pod sklem před vchodem. Bazilika nemá zvonici. Na jižní straně leží bronzový lev, který hlídá Hrob neznámého vojína. Sem pokládají věnce zahraniční delegace."
+     "story": "Podle tohohle kostela dostalo celé město jméno, a to v 15. století. Raně byzantská bazilika pochází ze 6. století a stojí na místě římského divadla a několika starších kostelů. Během staletí byla mešitou a dokonce i hasičskou zbrojnicí.\n\nPod podlahou je labyrint římských hrobek: kolem baziliky našli asi 50 hrobek a nejdůležitější z nich, hrobka Honoria z 5.–6. století, je vidět pod sklem před vchodem. Bazilika nemá zvonici. Na jižní straně leží bronzový lev, který hlídá Hrob neznámého vojína. Sem pokládají věnce zahraniční delegace.",
+     "photos": [
+      {
+       "u": "/assets/sofie/sof-sofie-1.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/sofie/sof-sofie-2.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/sofie/sof-lev.jpg",
+       "o": "P"
+      }
+     ]
     },
     {
      "name": "Katedrála Alexandra Něvského",
      "cat": "Památka",
      "time": "",
-     "desc": "Symbol Sofie se zlatými kupolemi, postavená na konci 19. století na památku ruských vojáků. Uvnitř je tma, svíčky a obrovské lustry.",
+     "desc": "Symbol Sofie se zlatými kupolemi, postavená na památku ruských vojáků. Tady free tour skončila. Na konci se průvodcům dává dobrovolný příspěvek, my jsme měli v hotovosti jen 5 €, tak jsme dali ty. Ověřeno 28. 12.",
      "fee": "zdarma",
-     "tip": "",
+     "tip": "Na free tour si vezměte hotovost na příspěvek. A teplé oblečení: prohlídka trvá přes dvě hodiny venku a v prosinci se pořádně vymrzne.",
      "web": "",
      "lat": 42.6959,
      "lng": 23.3328,
-     "story": "Symbol Sofie i celého Bulharska a největší katedrála na Balkáně. Vejde se do ní 5 000 lidí a patří mezi 50 největších křesťanských kostelů na světě. O stavbě rozhodl parlament v roce 1880, základní kámen položili v roce 1882 na tehdy nejvyšším místě Sofie, ale většina se postavila až v letech 1904–1912. Vysvěcená byla v roce 1924.\n\nJe poděkováním asi 200 000 ruským vojákům, kteří padli ve válce 1877–78, po níž se Bulharsko osvobodilo od Osmanů. Jmenuje se po ruském knížeti Alexandru Něvském ze 13. století, nebeském patronovi cara Alexandra II., osvoboditele. Navrhl ji ruský architekt Alexandr Pomerancev v neobyzantském stylu. Zlatá hlavní kupole je vysoká 45 metrů a zvonice přes 50 metrů. Kolem hlavní kupole je zevnitř tenkými zlatými písmeny napsaný Otčenáš, tak se uvnitř podívejte nahoru."
+     "story": "Symbol Sofie i celého Bulharska a největší katedrála na Balkáně. Vejde se do ní 5 000 lidí a patří mezi 50 největších křesťanských kostelů na světě. O stavbě rozhodl parlament v roce 1880, základní kámen položili v roce 1882 na tehdy nejvyšším místě Sofie, ale většina se postavila až v letech 1904–1912. Vysvěcená byla v roce 1924.\n\nJe poděkováním asi 200 000 ruským vojákům, kteří padli ve válce 1877–78, po níž se Bulharsko osvobodilo od Osmanů. Jmenuje se po ruském knížeti Alexandru Něvském ze 13. století, nebeském patronovi cara Alexandra II., osvoboditele. Navrhl ji ruský architekt Alexandr Pomerancev v neobyzantském stylu. Zlatá hlavní kupole je vysoká 45 metrů a zvonice přes 50 metrů. Kolem hlavní kupole je zevnitř tenkými zlatými písmeny napsaný Otčenáš, tak se uvnitř podívejte nahoru.",
+     "photos": [
+      {
+       "u": "/assets/sofie/sof-nevsky-1.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/sofie/sof-nevsky-2.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/sofie/sof-nevsky-3.jpg",
+       "o": "P"
+      }
+     ]
     },
     {
-     "name": "Katedrála sv. Josefa",
+     "name": "Sofijská univerzita sv. Klimenta Ochridského",
      "cat": "Památka",
      "time": "",
-     "desc": "Moderní katolická katedrála postavená znovu na místě kostela zničeného za války. Vstup zdarma.",
+     "desc": "Mohutná budova se zelenou kupolí naproti parku za Něvským, sem jsme došli po skončení prohlídky. Před schody sedí dvě bronzové sochy. Ověřeno 28. 12.",
      "fee": "",
      "tip": "",
      "web": "",
-     "lat": 42.6986,
-     "lng": 23.3206
+     "lat": 42.6935,
+     "lng": 23.3349,
+     "photos": [
+      {
+       "u": "/assets/sofie/sof-univerzita-2.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/sofie/sof-univerzita-1.jpg",
+       "o": "P"
+      }
+     ],
+     "story": "Nejstarší vysoká škola v Bulharsku, založená v roce 1888. Jmenuje se po sv. Klimentu Ochridském, žákovi Cyrila a Metoděje. Hlavní budovu zaplatili bratři Evlogi a Christo Georgievovi, bohatí obchodníci, a právě oni sedí jako bronzové sochy u vchodu."
     },
     {
-     "name": "Ženský trh",
+     "name": "Suvenýry v Kauflandu v Centrální tržnici",
      "cat": "Jídlo",
      "time": "",
-     "desc": "Tržnice s ovocem, sýry, nakládanou zeleninou a levným jídlem. O kus dál stojí Centrální hala z roku 1911.",
-     "fee": "",
-     "tip": "Pozor na kapsáře",
-     "web": "",
-     "lat": 42.701,
-     "lng": 23.3195
-    },
-    {
-     "name": "Přírodovědné muzeum",
-     "cat": "Muzeum",
-     "time": "",
-     "desc": "Nejstarší muzeum v Bulharsku, vycpaná zvířata, minerály a hmyz na několika patrech. Plán B, kdybychom mrzli: jako jedno z mála muzeí má otevřeno i v pondělí.",
-     "fee": "€6,50",
-     "tip": "Denně 10–18 h, poslední vstup 17:30",
-     "web": "",
-     "lat": 42.6957,
-     "lng": 23.3285
-    },
-    {
-     "name": "Kostel Sedmi svatých",
-     "cat": "Památka",
-     "time": "",
-     "desc": "Bývalá mešita přestavěná na pravoslavný kostel, zasvěcený Cyrilovi, Metodějovi a jejich žákům.",
+     "desc": "Ze Serdiky jsme došli do Centrální tržnice naproti mešitě a v Kauflandu nahoře nakoupili suvenýry. Pak oběd: těstoviny. Ověřeno 28. 12.",
      "fee": "",
      "tip": "",
      "web": "",
-     "lat": 42.6913,
-     "lng": 23.3291,
-     "story": "Kostel Sedmi svatých (Sveti Sedmochislenitsi) vznikl přestavbou osmanské Černé mešity. Je zasvěcený Cyrilovi, Metodějovi a jejich pěti žákům, kteří šířili slovanské písmo."
+     "lat": 42.7003,
+     "lng": 23.3221
     },
     {
      "name": "Sofia Christmas Fest u NDK",
@@ -690,28 +828,44 @@
    ],
    "routes": [
     {
-     "label": "Pěšky: Justiční palác → Ruský kostel → divadlo → sv. Sofie → Něvský → sv. Josef → Ženský trh",
+     "label": "Pěšky (free tour): Justiční palác → pítko → podchod → prezident a rotunda → muzeum → žluté kostky",
      "stops": [
       0,
       1,
       2,
       3,
       4,
-      5,
-      6,
-      7
+      5
      ],
      "mode": "walk"
     },
     {
-     "label": "Pěšky: Ženský trh → muzeum → Sedmi svatých → NDK",
+     "label": "Pěšky: žluté kostky → Trabant → Ruský kostel → sv. Sofie → Něvský → univerzita",
      "stops": [
+      5,
+      6,
       7,
       8,
       9,
       10
      ],
      "mode": "walk"
+    },
+    {
+     "label": "Univerzita → Serdika a Centrální tržnice",
+     "stops": [
+      10,
+      11
+     ],
+     "mode": "transit"
+    },
+    {
+     "label": "Večer: tržnice → trh u NDK (metro M2)",
+     "stops": [
+      11,
+      12
+     ],
+     "mode": "transit"
     }
    ]
   },
@@ -720,8 +874,19 @@
    "date": "Út 29. 12. 2026",
    "title": "Parky, socialistické umění a odlet",
    "stay": "",
-   "intro": "Poslední dopoledne v klidu, a kdyby mrzlo, místo parků jedno z muzeí v centru, která jsou v pondělí zavřená: procházka Doktorskou zahradou a Borisovou zahradou, největším parkem ve městě, a pak Muzeum socialistického umění s parkem plným soch, které po roce 1989 sundali z ulic. Na oběd poslední banice a v 16 h metrem na letiště.",
+   "intro": "Ráno podzemí pod bazilikou sv. Sofie, které mělo v pondělí zavřeno. Poslední dopoledne v klidu, a kdyby mrzlo, místo parků jedno z muzeí v centru, která jsou v pondělí zavřená: procházka Doktorskou zahradou a Borisovou zahradou, největším parkem ve městě, a pak Muzeum socialistického umění s parkem plným soch, které po roce 1989 sundali z ulic. Na oběd poslední banice a v 16 h metrem na letiště.",
    "places": [
+    {
+     "name": "Podzemí baziliky sv. Sofie (nekropole)",
+     "cat": "Muzeum",
+     "time": "10:00",
+     "desc": "Pod bazilikou, podle které má město jméno, je podzemní muzeum: kolem 50 hrobek, některé s freskami, mozaiky a zbytky starších kostelů. Vchod je zevnitř kostela. V pondělí jsme narazili na zavřeno, proto až teď.",
+     "fee": "cca 4 €",
+     "tip": "Podle průvodců listopad–duben út–ne 10–17:30. Schody a místy nerovná podlaha.",
+     "web": "",
+     "lat": 42.6965,
+     "lng": 23.3315
+    },
     {
      "name": "Národní archeologické muzeum",
      "cat": "Muzeum",
@@ -813,22 +978,23 @@
    ],
    "routes": [
     {
-     "label": "Trasa pěšky: muzea → parky → Muzeum socialistického umění",
+     "label": "Trasa pěšky: podzemí sv. Sofie → muzea → parky → Muzeum socialistického umění",
      "stops": [
       0,
       1,
       2,
       3,
       4,
-      5
+      5,
+      6
      ],
      "mode": "walk"
     },
     {
      "label": "Trasa: banice na Pirotské → letiště (metrem)",
      "stops": [
-      6,
-      7
+      7,
+      8
      ],
      "mode": "transit"
     }

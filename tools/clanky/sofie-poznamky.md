@@ -13,3 +13,10 @@
   - oběd Oriental grill: 20 € za dva
 - 27. 12. za tržnicí synagoga, pak pěknou uličkou dokola.
 - Od synagogy dokola dvěma pěknými ulicemi (tramvajová se stromořadím + pěší s obchůdky), západ slunce.
+- 28. 12. free tour (11:00 od lvů u Justičního paláce): moc lidí, EN i ES skupiny; první zastávka Sveta Nedelja (už známe).
+- Teplý pramen u lázní – den předtím jsme ho přehlédli; 46 °C, dá se napít, zákaz koupání/mytí.
+- Podchod pod Largem s římskými ruinami pod skleněnými kopulemi – mysleli jsme, že je to muzeum, je to obyčejný volný podchod.
+- Rotunda sv. Jiří: 2 dny jsme chodili kolem a nenašli ji – je ve dvoře za Úřadem prezidenta, přes zavřenou bránu se závorou („kdo by ji tu mezi baráky našel“). Dobrá pointa do článku.
+- Cestou Trabant v parku u carského paláce, Ruský kostel, sv. Sofie (podzemí v pondělí zavřeno → úterý).
+- Konec free tour u Něvského, hrozně vymrzlá; příspěvek jen 5 € (víc hotovosti nebylo) → tip: mít hotovost.
+- Pak univerzita, Kaufland suvenýry, těstoviny k obědu.

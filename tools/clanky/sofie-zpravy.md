@@ -62,3 +62,17 @@ Trošku jsem nás navigovala já totiž a mysleli jsme si, že těch 20 minut do
 **12:31** – Přidáme tam zajímavost o těch kostičkách cara Osvoboditele – jsou z Budapešti, speciální kámen atd.
 
 **18:35** – Free tour začala u těch 2 lvů a pak jsme šli sem (Sveta Nedelja), ale už jsme to včera viděli.
+
+**18:37** – Pak jsme šli k těmto lázním a co jsme si včera nevšimli, je tu teplý pramen, ze kterého se dá napít (na ceduli 46 °C).
+
+**18:37** – Pak jsme se tímhle vchodem dostali k těm ruinám, které jsme si mysleli, že patří k tomu muzeu, ale ve skutečnosti je to jen takhle pěkný podchod pod silnicí. (fotky + video)
+
+**18:38** – Pak tedy tenhle dům (Úřad prezidenta) a cesta ke skryté rotundě, která tam stojí, protože nějaká paní říkala, že kdo by ji tam našel takhle v barácích, a měla pravdu. 2 dny jsme o ní věděli, že tam někde má být, a ani jednou jsme ji neviděli, a to jsme stále chodili okolo. Nenapadlo by nás vejít do té zavřené červené brány.
+
+**18:39** – Pak jsme šli po té žluté cestě, parkem s tímhle kostelem (Ruský kostel, cestou Trabant a archeologické muzeum) k tomu kostelu Sofia, po kterém má Sofia jméno.
+
+**18:39** – Toto je on, kostel Sofie. Zítra se tam půjdeme podívat do katakomb, dneska v pondělí měl zavřeno.
+
+**18:41** – Pak už jsem byla hrozně vymrzlá, ale šli jsme sem (Alexandr Něvský) a tam byl konec prohlídky. Zaplatili jsme za free tour malý příspěvek (měli jsme jen 5 € v hotovosti) a šli jsme si po svých.
+
+**18:42** – Došli jsme ještě k tomuhle domku (Sofijská univerzita) a pak už jsme šli na Serdika metro, pro nějaké suvenýrky do toho Kauflandu naproti mešitě, a jeli jsme si dát těstovinky k obědu a najít letenky do Ameriky.
