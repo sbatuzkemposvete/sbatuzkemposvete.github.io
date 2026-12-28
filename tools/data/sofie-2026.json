@@ -366,13 +366,27 @@
      "name": "Mešita Banja Baši",
      "cat": "Památka",
      "time": "",
-     "desc": "Osmanská mešita z 16. století, která slouží věřícím dodnes.",
+     "desc": "Mešita s velkou kupolí a štíhlým minaretem stojí přímo u bulváru, pár kroků od metra Serdika. Ověřeno 27. 12.",
      "fee": "",
      "tip": "",
      "web": "",
      "lat": 42.6996,
      "lng": 23.3226,
-     "story": "Jediná dnes fungující mešita v Sofii, kdysi jich tu za Osmanů bylo kolem sedmdesáti. Postavili ji v letech 1566–1567 a připisuje se Mimaru Sinanovi, nejslavnějšímu osmanskému architektovi (stavěl i v Edirne a Istanbulu). Atribuce ale není stoprocentně ověřená.\n\nNázev znamená „mnoho lázní“: stála přímo u horkých pramenů a vedle tureckých lázní. Zbytky původních lázní odkryli archeologové v letech 2003–2004. Kupole má vnitřní průměr 15 metrů. Mešita, Sveta Nedelja a synagoga stojí pár set metrů od sebe a Sofijané tomu říkají „trojúhelník náboženské tolerance“."
+     "story": "Jediná dnes fungující mešita v Sofii, kdysi jich tu za Osmanů bylo kolem sedmdesáti. Postavili ji v letech 1566–1567 a připisuje se Mimaru Sinanovi, nejslavnějšímu osmanskému architektovi (stavěl i v Edirne a Istanbulu). Atribuce ale není stoprocentně ověřená.\n\nNázev znamená „mnoho lázní“: stála přímo u horkých pramenů a vedle tureckých lázní. Zbytky původních lázní odkryli archeologové v letech 2003–2004. Kupole má vnitřní průměr 15 metrů. Mešita, Sveta Nedelja a synagoga stojí pár set metrů od sebe a Sofijané tomu říkají „trojúhelník náboženské tolerance“.",
+     "photos": [
+      {
+       "u": "/assets/sofie/sof-mesita-1.jpg",
+       "o": "L"
+      },
+      {
+       "u": "/assets/sofie/sof-mesita-2.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/sofie/sof-mesita-3.jpg",
+       "o": "L"
+      }
+     ]
     },
     {
      "name": "Centrální tržnice (Centralni Hali)",
