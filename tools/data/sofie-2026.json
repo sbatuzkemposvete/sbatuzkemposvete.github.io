@@ -324,13 +324,27 @@
      "name": "Socha sv. Sofie",
      "cat": "Památka",
      "time": "",
-     "desc": "Pozlacená socha patronky města na vysokém sloupu nad náměstím Nezávislosti.",
+     "desc": "Socha patronky města na vysokém sloupu. Za ní je vidět bývalý Dům strany (dnes s nápisem Народно събрание, parlament), kolem budovy Larga. Při západu slunce je obloha za ní růžová, krásné na fotky. Ověřeno 27. 12.",
      "fee": "zdarma",
      "tip": "Přímo nad stanicí metra Serdika, nejlíp je vidět od Larga.",
      "web": "",
      "lat": 42.6973,
      "lng": 23.3221,
-     "story": "Sv. Sofie stojí na sloupu od roku 2000, a to na místě, kde do konce komunismu stála socha Lenina. V jedné ruce drží sovu jako symbol moudrosti a ve druhé vavřínový věnec."
+     "story": "Sv. Sofie stojí na sloupu od roku 2000, a to na místě, kde do konce komunismu stála socha Lenina. V jedné ruce drží sovu jako symbol moudrosti a ve druhé vavřínový věnec.",
+     "photos": [
+      {
+       "u": "/assets/sofie/sof-sofie-socha-1.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/sofie/sof-sofie-socha-2.jpg",
+       "o": "L"
+      },
+      {
+       "u": "/assets/sofie/sof-sofie-socha-3.jpg",
+       "o": "P"
+      }
+     ]
     },
     {
      "name": "Katedrála Sveta Nedelja",
