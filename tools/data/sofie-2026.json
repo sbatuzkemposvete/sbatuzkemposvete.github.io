@@ -537,6 +537,23 @@
    "intro": "Co jsme v neděli nestihli: Ruský kostel, Národní divadlo, kostel sv. Sofie a katedrála Alexandra Něvského, všechno kousek od sebe. Pak katolická katedrála sv. Josefa, Ženský trh, Přírodovědné muzeum (otevřeno i v pondělí) a kostel Sedmi svatých. Večer naposledy na vánoční trh u NDK, 28. 12. je jeho poslední den.",
    "places": [
     {
+     "name": "Justiční palác (sraz Free Sofia Tour)",
+     "cat": "Památka",
+     "time": "11:00",
+     "desc": "Mohutná budova soudu se sloupy a bronzovými lvy na bulváru Vitoša. Před ní je sraz bezplatné procházky Free Sofia Tour. Bylo tu hodně lidí, anglické i španělské skupiny. Ověřeno 28. 12.",
+     "fee": "zdarma (na konci spropitné)",
+     "tip": "Free walking tour začíná v 11:00 a ve 14:00. Počítejte s davem, skupiny jsou velké.",
+     "web": "",
+     "lat": 42.6953,
+     "lng": 23.3207,
+     "photos": [
+      {
+       "u": "/assets/sofie/sof-justicni-palac.jpg",
+       "o": "P"
+      }
+     ]
+    },
+    {
      "name": "Ruský kostel sv. Mikuláše",
      "cat": "Památka",
      "time": "",
@@ -643,24 +660,25 @@
    ],
    "routes": [
     {
-     "label": "Pěšky: Ruský kostel → divadlo → sv. Sofie → Něvský → sv. Josef → Ženský trh",
+     "label": "Pěšky: Justiční palác → Ruský kostel → divadlo → sv. Sofie → Něvský → sv. Josef → Ženský trh",
      "stops": [
       0,
       1,
       2,
       3,
       4,
-      5
+      5,
+      6
      ],
      "mode": "walk"
     },
     {
      "label": "Pěšky: Ženský trh → muzeum → Sedmi svatých → NDK",
      "stops": [
-      5,
       6,
       7,
-      8
+      8,
+      9
      ],
      "mode": "walk"
     }
