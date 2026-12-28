@@ -60,3 +60,5 @@ Trošku jsem nás navigovala já totiž a mysleli jsme si, že těch 20 minut do
 **12:25** – Jak je ta závora, tak se jde dovnitř (fotka vchodu k rotundě).
 
 **12:31** – Přidáme tam zajímavost o těch kostičkách cara Osvoboditele – jsou z Budapešti, speciální kámen atd.
+
+**18:35** – Free tour začala u těch 2 lvů a pak jsme šli sem (Sveta Nedelja), ale už jsme to včera viděli.
