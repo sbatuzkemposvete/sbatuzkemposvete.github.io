@@ -52,3 +52,7 @@ Trošku jsem nás navigovala já totiž a mysleli jsme si, že těch 20 minut do
 ## Po 28. 12.
 
 **11:11** – Dobrý, tak teď jsme na Sofia Free Tour před tímhle palácem (Justiční palác) a byla to docela zrada, protože tu jsou anglické i španělské skupiny a je jich hodně. V 11 a ve 14 mají free walking tour.
+
+**11:39** – (poslána nahrávka průvodce z free tour, kvůli hluku zatím nepřepsaná)
+
+**12:21** – Jsme u té rotundy, St George bazilika, byla zrada se dostat dovnitř, musí se projít branou, která vypadá, že se tam nesmí, pak to vyfotím.

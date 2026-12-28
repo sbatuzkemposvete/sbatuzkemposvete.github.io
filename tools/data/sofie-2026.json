@@ -378,12 +378,16 @@
      "time": "",
      "desc": "Tři obří budovy z 50. let kolem náměstí. Uprostřed bývalý Dům komunistické strany, dnes s nápisem Народно събрание (parlament). Večer jsou fasády nasvícené a před nimi stojí malý kamenný kostelík sv. Petky. Ověřeno 27. 12.",
      "fee": "",
-     "tip": "",
+     "tip": "Rotunda je schovaná ve dvoře za Úřadem prezidenta. Vchod je přes bránu, která vypadá, jako by se tam nesmělo, ale projít se dá (ověřeno 28. 12.).",
      "web": "",
      "lat": 42.6976,
      "lng": 23.3236,
      "story": "Largo je soubor tří obrovských budov ve stalinistickém stylu, postavených v letech 1949–1956. V čele stojí bývalý Dům komunistické strany, který dřív zdobila rudá pěticípá hvězda. Dnes ho používá parlament a bývalé ministerstvo elektrifikace je dnes Úřad prezidenta. Pod Largem jsou pod skleněnými kopulemi vidět římské ruiny.\n\nVe dvoře za Úřadem prezidenta (u hotelu Sofia Balkan) se ukrývá malá cihlová rotunda sv. Jiří. Postavili ji na začátku 4. století jako římské lázně, později se z ní stal kostel a považuje se za nejstarší stavbu v Sofii. Uvnitř je pět vrstev fresek z 10.–14. století. Nejkrásnější je tvář anděla z 10. století. Je to funkční kostel, návštěvníci jsou vítaní.",
      "photos": [
+      {
+       "u": "/assets/sofie/sof-rotunda-1.jpg",
+       "o": "P"
+      },
       {
        "u": "/assets/sofie/sof-largo-1.jpg",
        "o": "L"
