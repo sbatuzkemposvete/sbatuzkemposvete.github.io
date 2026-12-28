@@ -143,7 +143,7 @@
   {
    "label": "Den 2",
    "date": "Ne 27. 12. 2026",
-   "title": "Bojana, jezírko, Dragalevci a večerní centrum",
+   "title": "Bojana, zamrzlé jezero, Dragalevci a večerní centrum",
    "stay": "Aviva Living by Flat Manager (apartmán), Sofie",
    "intro": "Ráno metrem M2 na Vitošu a autobusem 64 k Bojanskému kostelu. Pak pěšky lesem k Bojanskému jezeru a dál k Dragalevskému klášteru. Od kláštera jsme jeli autobusem 66 zpátky k metru Vitoša a v obchoďáku u stanice si dali pozdní oběd a zahřáli se. Večer metrem do centra na Serdiku a procházka po nasvícených památkách: Serdika a socha sv. Sofie, nejdřív Sveta Nedelja (zavírá v 18), rotunda, mešita, Centrální tržnice, lázně, Ruský kostel, divadlo, sv. Sofie a Alexandr Něvský. Domů jsme se vrátili pěšky z centra, kolem nasvícené Sveta Nedelje.",
    "places": [
@@ -500,7 +500,42 @@
        "o": "L"
       }
      ]
+    }
+   ],
+   "routes": [
+    {
+     "label": "Pěšky: Bojanský kostel → Bojanské jezero → Dragalevský klášter",
+     "stops": [
+      0,
+      1,
+      2
+     ],
+     "mode": "walk"
     },
+    {
+     "label": "Večer pěšky: Serdika → sv. Petka → Sveta Nedelja → rotunda → mešita → tržnice → synagoga → uličky → lázně",
+     "stops": [
+      4,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ],
+     "mode": "walk"
+    }
+   ]
+  },
+  {
+   "label": "Den 3",
+   "date": "Po 28. 12. 2026",
+   "title": "Ruský kostel, Něvský, trhy a poslední večer u NDK",
+   "stay": "Aviva Living by Flat Manager (apartmán), Sofie",
+   "intro": "Co jsme v neděli nestihli: Ruský kostel, Národní divadlo, kostel sv. Sofie a katedrála Alexandra Něvského, všechno kousek od sebe. Pak katolická katedrála sv. Josefa, Ženský trh, Přírodovědné muzeum (otevřeno i v pondělí) a kostel Sedmi svatých. Večer naposledy na vánoční trh u NDK, 28. 12. je jeho poslední den.",
+   "places": [
     {
      "name": "Ruský kostel sv. Mikuláše",
      "cat": "Památka",
@@ -548,53 +583,7 @@
      "lat": 42.6959,
      "lng": 23.3328,
      "story": "Symbol Sofie i celého Bulharska a největší katedrála na Balkáně. Vejde se do ní 5 000 lidí a patří mezi 50 největších křesťanských kostelů na světě. O stavbě rozhodl parlament v roce 1880, základní kámen položili v roce 1882 na tehdy nejvyšším místě Sofie, ale většina se postavila až v letech 1904–1912. Vysvěcená byla v roce 1924.\n\nJe poděkováním asi 200 000 ruským vojákům, kteří padli ve válce 1877–78, po níž se Bulharsko osvobodilo od Osmanů. Jmenuje se po ruském knížeti Alexandru Něvském ze 13. století, nebeském patronovi cara Alexandra II., osvoboditele. Navrhl ji ruský architekt Alexandr Pomerancev v neobyzantském stylu. Zlatá hlavní kupole je vysoká 45 metrů a zvonice přes 50 metrů. Kolem hlavní kupole je zevnitř tenkými zlatými písmeny napsaný Otčenáš, tak se uvnitř podívejte nahoru."
-    }
-   ],
-   "routes": [
-    {
-     "label": "Pěšky: Bojanský kostel → Bojanské jezero → Dragalevský klášter",
-     "stops": [
-      0,
-      1,
-      2
-     ],
-     "mode": "walk"
     },
-    {
-     "label": "Večer 1. část: Serdika → sv. Sofie → Sveta Nedelja → rotunda → mešita → tržnice → synagoga → lázně",
-     "stops": [
-      4,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13
-     ],
-     "mode": "walk"
-    },
-    {
-     "label": "Večer 2. část: lázně → Ruský kostel → divadlo → sv. Sofie → Něvský",
-     "stops": [
-      13,
-      14,
-      15,
-      16,
-      17
-     ],
-     "mode": "walk"
-    }
-   ]
-  },
-  {
-   "label": "Den 3",
-   "date": "Po 28. 12. 2026",
-   "title": "Synagoga, trhy a poslední večer u NDK",
-   "stay": "Aviva Living by Flat Manager (apartmán), Sofie",
-   "intro": "Památky kolem Serdiky jsme prošli už v neděli večer, takže pondělí je volnější. Dopoledne katolická katedrála sv. Josefa, pak Ženský trh a Centrální hala na jídlo. Odpoledne Přírodovědné muzeum (otevřeno i v pondělí) a kostel Sedmi svatých. Večer naposledy na vánoční trh u NDK, 28. 12. je jeho poslední den.",
-   "places": [
     {
      "name": "Katedrála sv. Josefa",
      "cat": "Památka",
@@ -654,13 +643,24 @@
    ],
    "routes": [
     {
-     "label": "Pěšky: sv. Josef → Ženský trh → muzeum → Sedmi svatých → NDK",
+     "label": "Pěšky: Ruský kostel → divadlo → sv. Sofie → Něvský → sv. Josef → Ženský trh",
      "stops": [
       0,
       1,
       2,
       3,
-      4
+      4,
+      5
+     ],
+     "mode": "walk"
+    },
+    {
+     "label": "Pěšky: Ženský trh → muzeum → Sedmi svatých → NDK",
+     "stops": [
+      5,
+      6,
+      7,
+      8
      ],
      "mode": "walk"
     }

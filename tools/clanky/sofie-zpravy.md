@@ -1,0 +1,50 @@
+# Sofie 2026 – co jsi mi psala z cesty
+
+Tvoje zprávy, jak jsi je posílala (bez fotek a bez mých odpovědí). Po návratu z nich uděláme itinerář a článek.
+
+## So 26. 12.
+
+**16:25** – Přiletěli jsme do Sofie, let byl v pohodě, letěli jsme hodinu a 40 minut, přiletěli jsme a neprší, jen je tady trošku větší zima než u nás.
+Vylezli jsme z letadla na miniterminál 1 a přímo před ním jsme nastoupili do shuttle busu, který jezdí každou půl hodinu. A jedeme na terminál 2 na metro.
+
+**16:43** – Vlezli jsme do metra, dojeli jsme před terminál (2) a všude jsou cedule k metru – šlo to normálně zaplatit telefonem a stálo to 0,8 € a jedeme do centra.
+
+**16:57** – Tady bydlíme (Aviva Living by Flat Manager).
+
+**17:10** – Poslán opravený propočet rozpočtu (jídlo 1 000 Kč/os/den, MHD 500, vstupy 1 000, suvenýry 500).
+
+**17:13** – Máme s sebou: 4 trička (2× termo), svetr, džíny, dlouhé ponožky 5×, spodní prádlo, termo kalhoty, sportovnější boty, bundu, čepici, Ibalgin, powerbanku, nabíječky, tablet, hodinky, pas a hotovost.
+
+**18:28** – Trošku jsme pos…, že jsme se nepodívali na lístek na MHD, třeba nějaký třídenní.
+
+**18:32** – Teď už jedeme podruhé, jedeme na ten trh a jedeme metrem zase. Nešli jsme pěšky, ale jeli jsme z naší zastávky Opalčenska na M2 modré, přestupní Serdika II, a jedeme na National Palace of Culture.
+Trošku jsem nás navigovala já totiž a mysleli jsme si, že těch 20 minut dojdeme, ale pak jsme došli úplně na druhou stranu, pak jsem koukala, že tam jede přímá tramvaj, ale až když jsme vlezli do metra, tak jsem si všimla, že jsem debil, že to je tramvaj a ne metro 🤦🏻‍♀️🤦🏻‍♀️
+
+**18:39** – Zase jsme jeli špatně, místo ze Serdiky na National Palace of Culture jsme jeli na Lavov most, protože jsem někde přečetla, že máme jet na Obelju. No tak jsme alespoň teď těch 0,8 € vyjezdili.
+
+**18:40** – Jo, už jedeme dál.
+
+**20:09** – Byli jsme na trzích, … a pak jsme šli domů po té Vitosha blvd a teď jedeme tu jednu zastávku metrem na Opalčensku, testujeme, jestli se to na 2 € opravdu zastaví.
+
+**22:05** – Přemýšlíme nad zítřejším výletem, že bychom se takhle prošli… chtěla jsem na vodopád, ale to je prý moc převýšení, tak jsou tam nějaká jezírka nebo něco?
+
+## Ne 27. 12.
+
+**15:55** – Prošli jsme se, došli jsme k tomu druhému kostelu, od něj jeli 66 na Vitosha metro station a došli si na pozdní oběd do obchoďáku a projít a trošku se ohřát v obchoďáku u Vitosha metro station. Teď jedeme do centra na Serdiku 2 a chtěli bychom se tam projít po okolí a podívat se po památkách a potom domů.
+
+**16:53** – V tom Central Hall je nahoře Kaufland a dole je kavárna a cukrárna a nějaké knihkupectví atd. Nevím do kolika mají.
+
+## Po 28. 12. (zpětně k neděli)
+
+- Tady ještě fotka z trhu s koblížkem, mají moc výborné sladké pečivo plněné tunou krému.
+- Procházka: jezero bylo fakt moc hezké, udělali jsme tam sněhuláka, konečně jsme si užili alespoň trošku sníh, když u nás žádný moc není 🥲. Ze začátku to bylo docela stoupání do kopce, až k tomu jezeru to byl kopec, a potom už příjemná procházka po zasněžené rovince v podstatě až k tomu druhému kostelu.
+- Tohle byl náš oběd v tom obchoďáku, nakonec jsme byli v nějakém Oriental grillu, asi to bylo spíš takové turecké, ale tady to mají všechno podobné. Oběd nás stál 20 €.
+- Potom jsme jeli a když jsme vystoupili z metra, tak tam byly ty vykopávky a tahle kaplička.
+- Krásně bylo vidět na katedrálu (Sveta Nedelja s Vitošou).
+- Šli jsme na mešitu. Potom na ten nákup, jak tam je uvnitř Kaufland, ale to jsem zapomněla vyfotit.
+- Tady tohle bylo za tržnicí (synagoga) a potom jsme šli dokola takovou pěknou uličkou. Tohle jsou ty dvě pěkné ulice v okolí.
+- Tady máme ještě tu sochu (sv. Sofie).
+- Krásné červánky a pohled podle mě nějak k Vitosha blvd.
+- Tohle je myslím nějaká budova komunistického něco? (Largo)
+- Lázně, co patří k mešitě, a katedrála ve tmě, protože jsme kolem ní potom šli pěšky domů z centra.
+- Tak a to byl celý náš den.
