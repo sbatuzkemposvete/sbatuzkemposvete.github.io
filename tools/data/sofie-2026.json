@@ -336,13 +336,19 @@
      "name": "Katedrála Sveta Nedelja",
      "cat": "Památka",
      "time": "",
-     "desc": "Velká pravoslavná katedrála na začátku bulváru Vitoša, uvnitř celá pomalovaná.",
+     "desc": "Velká katedrála se zelenými kupolemi. Od Larga a stanice Serdika je na ni krásný výhled a za ní se tyčí zasněžená Vitoša. Ověřeno 27. 12.",
      "fee": "",
-     "tip": "Otevřeno do 18:00, tak sem jděte jako první.",
+     "tip": "Otevřeno do 18:00, tak sem jděte jako první. Nejhezčí fotka je od Larga, s horou v pozadí.",
      "web": "",
      "lat": 42.6968,
      "lng": 23.3211,
-     "story": "Kostel stojí na náměstí, které je srdcem města už od římských dob. Na tomhle místě stál chrám už v 10. století a od 18. století je to katedrála sofijského biskupa. Uvnitř jsou ostatky srbského krále Štěpána Milutina, které se sem dostaly po staletích stěhování.\n\nNejtemnější kapitola: 16. dubna 1925 tu komunisté při pohřbu odpálili bombu, aby zabili cara Borise III. Car přežil, ale zemřelo přes 120 lidí, mezi nimi většina ministrů. Byl to nejkrvavější atentát v bulharských dějinách. Po útoku kostel znovu postavili do dnešní podoby. Uvnitř stojí za pohled vyřezávaný ikonostas z roku 1865 a zvony, které výbuch přežily. Na náměstí bývají svatby i křtiny."
+     "story": "Kostel stojí na náměstí, které je srdcem města už od římských dob. Na tomhle místě stál chrám už v 10. století a od 18. století je to katedrála sofijského biskupa. Uvnitř jsou ostatky srbského krále Štěpána Milutina, které se sem dostaly po staletích stěhování.\n\nNejtemnější kapitola: 16. dubna 1925 tu komunisté při pohřbu odpálili bombu, aby zabili cara Borise III. Car přežil, ale zemřelo přes 120 lidí, mezi nimi většina ministrů. Byl to nejkrvavější atentát v bulharských dějinách. Po útoku kostel znovu postavili do dnešní podoby. Uvnitř stojí za pohled vyřezávaný ikonostas z roku 1865 a zvony, které výbuch přežily. Na náměstí bývají svatby i křtiny.",
+     "photos": [
+      {
+       "u": "/assets/sofie/sof-nedelja-vitosa.jpg",
+       "o": "P"
+      }
+     ]
     },
     {
      "name": "Largo a rotunda sv. Jiří",
