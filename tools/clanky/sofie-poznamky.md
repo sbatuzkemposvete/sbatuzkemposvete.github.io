@@ -11,3 +11,4 @@
 - 27. 12. Bojana → jezero: ze začátku stoupák do kopce až k jezeru, cestou studánka. Jezero zamrzlé, moc hezké, postavili jsme malého sněhuláka, konečně trochu sněhu (doma žádný 🥲). Pak příjemná rovinka zasněženým lesem až ke klášteru.
 - 27. 12. oběd: Oriental grill v obchoďáku u metra Vitoša – spíš turecké (maso na plackách, rýže, bulgur, zelí).
   - oběd Oriental grill: 20 € za dva
+- 27. 12. za tržnicí synagoga, pak pěknou uličkou dokola.

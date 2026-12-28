@@ -401,6 +401,28 @@
      "story": "Velká historizující budova s věžičkami stojí přímo naproti mešitě Banja Baši a minerálním lázním, takže tvoří jeden z nejhezčích koutů centra. Uvnitř se dá v teple najíst nebo koupit něco na cestu a v suterénu narazíte na další kus římské Serdiky."
     },
     {
+     "name": "Synagoga",
+     "cat": "Památka",
+     "time": "",
+     "desc": "Pruhovaná budova s tmavými kupolemi a Davidovými hvězdami stojí hned za Centrální tržnicí. Ověřeno 27. 12.",
+     "fee": "",
+     "tip": "Je pár kroků za Centrální tržnicí. Odtud se dá vrátit pěknou uličkou dokola.",
+     "web": "",
+     "lat": 42.6987,
+     "lng": 23.3205,
+     "photos": [
+      {
+       "u": "/assets/sofie/sof-synagoga-1.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/sofie/sof-synagoga-2.jpg",
+       "o": "L"
+      }
+     ],
+     "story": "Sofijská synagoga byla otevřena v roce 1909 a patří k největším sefardským synagogám v Evropě. Zvenku je nápadná pruhy z cihel a kamene, maurskými okny a velkou kupolí."
+    },
+    {
      "name": "Centrální minerální lázně a pítka",
      "cat": "Památka",
      "time": "",
@@ -472,7 +494,7 @@
      "mode": "walk"
     },
     {
-     "label": "Večer 1. část: Serdika → sv. Sofie → Sveta Nedelja → rotunda → mešita → tržnice → lázně",
+     "label": "Večer 1. část: Serdika → sv. Sofie → Sveta Nedelja → rotunda → mešita → tržnice → synagoga → lázně",
      "stops": [
       4,
       6,
@@ -480,18 +502,19 @@
       8,
       9,
       10,
-      11
+      11,
+      12
      ],
      "mode": "walk"
     },
     {
      "label": "Večer 2. část: lázně → Ruský kostel → divadlo → sv. Sofie → Něvský",
      "stops": [
-      11,
       12,
       13,
       14,
-      15
+      15,
+      16
      ],
      "mode": "walk"
     }
@@ -502,7 +525,7 @@
    "date": "Po 28. 12. 2026",
    "title": "Synagoga, trhy a poslední večer u NDK",
    "stay": "Aviva Living by Flat Manager (apartmán), Sofie",
-   "intro": "Památky kolem Serdiky jsme prošli už v neděli večer, takže pondělí je volnější. Dopoledne katolická katedrála sv. Josefa a synagoga, pak Ženský trh a Centrální hala na jídlo. Odpoledne Přírodovědné muzeum (otevřeno i v pondělí) a kostel Sedmi svatých. Večer naposledy na vánoční trh u NDK, 28. 12. je jeho poslední den.",
+   "intro": "Památky kolem Serdiky jsme prošli už v neděli večer, takže pondělí je volnější. Dopoledne katolická katedrála sv. Josefa, pak Ženský trh a Centrální hala na jídlo. Odpoledne Přírodovědné muzeum (otevřeno i v pondělí) a kostel Sedmi svatých. Večer naposledy na vánoční trh u NDK, 28. 12. je jeho poslední den.",
    "places": [
     {
      "name": "Katedrála sv. Josefa",
@@ -514,17 +537,6 @@
      "web": "",
      "lat": 42.6986,
      "lng": 23.3206
-    },
-    {
-     "name": "Synagoga",
-     "cat": "Památka",
-     "time": "",
-     "desc": "Největší synagoga v jihovýchodní Evropě, otevřená v roce 1909.",
-     "fee": "",
-     "tip": "",
-     "web": "",
-     "lat": 42.6987,
-     "lng": 23.3205
     },
     {
      "name": "Ženský trh",
@@ -574,14 +586,13 @@
    ],
    "routes": [
     {
-     "label": "Pěšky: sv. Josef → synagoga → Ženský trh → muzeum → Sedmi svatých → NDK",
+     "label": "Pěšky: sv. Josef → Ženský trh → muzeum → Sedmi svatých → NDK",
      "stops": [
       0,
       1,
       2,
       3,
-      4,
-      5
+      4
      ],
      "mode": "walk"
     }
