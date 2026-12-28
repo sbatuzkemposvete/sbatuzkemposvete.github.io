@@ -231,7 +231,7 @@
      "name": "Dragalevský klášter",
      "cat": "Památka",
      "time": "13:00",
-     "desc": "Od jezera už je to příjemná procházka zasněženým lesem, v podstatě po rovince, až ke klášteru. Klášter ze 14. století je schovaný v lese na úpatí Vitoši.",
+     "desc": "Od jezera už je to příjemná procházka zasněženým lesem, v podstatě po rovince, až ke klášteru. Klášter ze 14. století je schovaný v lese na úpatí Vitoši. Kostelík s ikonou Panny Marie nad vchodem a půlkruhovým schodištěm stojí pod smrky a břízami, kolem je bílá obytná budova s červeno-bílými oblouky.",
      "fee": "zdarma",
      "tip": "Otevřeno 8:00–17:00. Zpátky autobusem 66 k metru Vitoša (ověřeno 27. 12.).",
      "web": "",
@@ -239,6 +239,22 @@
      "lng": 23.299,
      "story": "Klášter ze 14. století schovaný v lese na úpatí Vitoši. Z té doby pochází kostel i část fresek; rozšiřovali ho v letech 1818 a 1932. Na konci 19. století sem často jezdil Vasil Levski, bulharský národní hrdina, a klášter mu sloužil jako zázemí pro odbojovou činnost. Dnes v něm žijí jeptišky.",
      "photos": [
+      {
+       "u": "/assets/sofie/sof-dragalevci-1.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/sofie/sof-dragalevci-2.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/sofie/sof-dragalevci-3.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/sofie/sof-dragalevci-4.jpg",
+       "o": "P"
+      },
       {
        "u": "/assets/sofie/sof-les-snih-1.jpg",
        "o": "P"
