@@ -423,6 +423,35 @@
      "story": "Sofijská synagoga byla otevřena v roce 1909 a patří k největším sefardským synagogám v Evropě. Zvenku je nápadná pruhy z cihel a kamene, maurskými okny a velkou kupolí."
     },
     {
+     "name": "Pěkné uličky kolem synagogy",
+     "cat": "Procházka",
+     "time": "",
+     "desc": "Od synagogy jsme to vzali dokola dvěma pěknými ulicemi. Jedna je široká s tramvajovými kolejemi, stromořadím a barevnými domy, druhá je klidná pěší ulice s dlažbou, obchůdky a balkony. Za soumraku moc hezké. Ověřeno 27. 12.",
+     "fee": "zdarma",
+     "tip": "Ideální na cestu od synagogy zpátky k lázním a dál do centra, nejhezčí je to při západu slunce.",
+     "web": "",
+     "lat": 42.699,
+     "lng": 23.3198,
+     "photos": [
+      {
+       "u": "/assets/sofie/sof-ulicka-1.jpg",
+       "o": "L"
+      },
+      {
+       "u": "/assets/sofie/sof-ulicka-2.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/sofie/sof-ulicka-3.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/sofie/sof-ulicka-4.jpg",
+       "o": "P"
+      }
+     ]
+    },
+    {
      "name": "Centrální minerální lázně a pítka",
      "cat": "Památka",
      "time": "",
@@ -503,18 +532,19 @@
       9,
       10,
       11,
-      12
+      12,
+      13
      ],
      "mode": "walk"
     },
     {
      "label": "Večer 2. část: lázně → Ruský kostel → divadlo → sv. Sofie → Něvský",
      "stops": [
-      12,
       13,
       14,
       15,
-      16
+      16,
+      17
      ],
      "mode": "walk"
     }
