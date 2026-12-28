@@ -145,7 +145,7 @@
    "date": "Ne 27. 12. 2026",
    "title": "Bojana, jezírko, Dragalevci a večerní centrum",
    "stay": "Aviva Living by Flat Manager (apartmán), Sofie",
-   "intro": "Ráno metrem M2 na Vitošu a autobusem 64 k Bojanskému kostelu. Pak pěšky lesem k Bojanskému jezeru a dál k Dragalevskému klášteru. Od kláštera jsme jeli autobusem 66 zpátky k metru Vitoša a v obchoďáku u stanice si dali pozdní oběd a zahřáli se. Večer metrem do centra na Serdiku a procházka po nasvícených památkách: Serdika a socha sv. Sofie, nejdřív Sveta Nedelja (zavírá v 18), rotunda, mešita, Centrální tržnice, lázně, Ruský kostel, divadlo, sv. Sofie a Alexandr Něvský. Domů metrem ze stanice Sofijská univerzita (SU Sv. Kliment Ochridski), kousek od Něvského.",
+   "intro": "Ráno metrem M2 na Vitošu a autobusem 64 k Bojanskému kostelu. Pak pěšky lesem k Bojanskému jezeru a dál k Dragalevskému klášteru. Od kláštera jsme jeli autobusem 66 zpátky k metru Vitoša a v obchoďáku u stanice si dali pozdní oběd a zahřáli se. Večer metrem do centra na Serdiku a procházka po nasvícených památkách: Serdika a socha sv. Sofie, nejdřív Sveta Nedelja (zavírá v 18), rotunda, mešita, Centrální tržnice, lázně, Ruský kostel, divadlo, sv. Sofie a Alexandr Něvský. Domů jsme se vrátili pěšky z centra, kolem nasvícené Sveta Nedelje.",
    "places": [
     {
      "name": "Bojanský kostel",
@@ -350,7 +350,7 @@
      "name": "Katedrála Sveta Nedelja",
      "cat": "Památka",
      "time": "",
-     "desc": "Velká katedrála se zelenými kupolemi. Od Larga a stanice Serdika je na ni krásný výhled a za ní se tyčí zasněžená Vitoša. Ověřeno 27. 12. Při západu slunce tu nad náměstím a začátkem bulváru Vitoša byly krásné červánky.",
+     "desc": "Velká katedrála se zelenými kupolemi. Od Larga a stanice Serdika je na ni krásný výhled a za ní se tyčí zasněžená Vitoša. Ověřeno 27. 12. Při západu slunce tu nad náměstím a začátkem bulváru Vitoša byly krásné červánky. Večer je katedrála krásně nasvícená, šli jsme kolem ní pěšky domů.",
      "fee": "",
      "tip": "Otevřeno do 18:00, tak sem jděte jako první. Nejhezčí fotka je od Larga, s horou v pozadí.",
      "web": "",
@@ -365,6 +365,10 @@
       {
        "u": "/assets/sofie/sof-nedelja-cervanky.jpg",
        "o": "L"
+      },
+      {
+       "u": "/assets/sofie/sof-nedelja-noc.jpg",
+       "o": "P"
       }
      ]
     },
@@ -483,13 +487,19 @@
      "name": "Centrální minerální lázně a pítka",
      "cat": "Památka",
      "time": "",
-     "desc": "Budova bývalých městských lázní s pruhovanou fasádou, dnes Muzeum Sofie. Před ní z pítek teče teplá minerální voda, místní si ji nosí v kanystrech.",
+     "desc": "Pruhovaná budova s kupolemi a vysokým komínem hned vedle mešity. Ověřeno 27. 12.",
      "fee": "",
      "tip": "",
      "web": "",
      "lat": 42.6992,
      "lng": 23.324,
-     "story": "U horkých pramenů tu bylo posvátné místo už u Thráků v 6.–5. století př. n. l. a lázně tu měli i Římané. Dnešní žlutočervená budova, která vypadá spíš jako chrám, se otevřela 1. května 1913 na místě starých osmanských lázní a městu sloužila jako veřejné lázně až do konce 80. let. Od roku 2015 je v ní Muzeum dějin Sofie, které vypráví příběh města od Serdiky po dnešek.\n\nPřed budovou je park s kohoutky, ze kterých teče horká minerální voda. Místní tu stojí ve frontách s velkými lahvemi, aby si ji odnesli domů. Pozor, voda je opravdu horká! Na rohu náměstí je ještě vystavená malá středověká turecká lázeň."
+     "story": "U horkých pramenů tu bylo posvátné místo už u Thráků v 6.–5. století př. n. l. a lázně tu měli i Římané. Dnešní žlutočervená budova, která vypadá spíš jako chrám, se otevřela 1. května 1913 na místě starých osmanských lázní a městu sloužila jako veřejné lázně až do konce 80. let. Od roku 2015 je v ní Muzeum dějin Sofie, které vypráví příběh města od Serdiky po dnešek.\n\nPřed budovou je park s kohoutky, ze kterých teče horká minerální voda. Místní tu stojí ve frontách s velkými lahvemi, aby si ji odnesli domů. Pozor, voda je opravdu horká! Na rohu náměstí je ještě vystavená malá středověká turecká lázeň.",
+     "photos": [
+      {
+       "u": "/assets/sofie/sof-lazne-1.jpg",
+       "o": "L"
+      }
+     ]
     },
     {
      "name": "Ruský kostel sv. Mikuláše",
