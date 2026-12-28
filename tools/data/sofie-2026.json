@@ -294,13 +294,31 @@
      "name": "Římská Serdika",
      "cat": "Památka",
      "time": "",
-     "desc": "Zbytky antického města přímo mezi vládními budovami a ve vestibulu metra Serdika. Část je pod širým nebem, část pod náměstím.",
+     "desc": "Hned po výstupu z metra jsou vidět odkryté zbytky římských ulic a domů, v pozadí mešita Banja Baši. Ověřeno 27. 12.",
      "fee": "zdarma",
      "tip": "",
      "web": "",
      "lat": 42.6977,
      "lng": 23.3222,
-     "story": "Pod centrem leží římské město Serdika, předchůdce dnešní Sofie. Za Římanů tu město vzkvétalo od 1. do 6. století. Na vykopávky narazili v letech 2010–2012 při stavbě stanice metra Serdika II.\n\nV dubnu 2016 se otevřel komplex „Antická Serdika“. Pracovalo na něm asi 100 archeologů a pět architektů. Najdete tu dlážděné římské ulice, šest velkých budov a pozdně středověký kostel. Část je pod skleněnými kopulemi na náměstí Nezávislosti, další část je podzemní, přímo pod bulvárem. Ve stanici Serdika II jsou místo reklam vitríny s archeologickými nálezy, tak se cestou z metra rozhlédněte.\n\nKonstantin Veliký prý o Serdice říkal „Serdika je můj Řím!“."
+     "story": "Pod centrem leží římské město Serdika, předchůdce dnešní Sofie. Za Římanů tu město vzkvétalo od 1. do 6. století. Na vykopávky narazili v letech 2010–2012 při stavbě stanice metra Serdika II.\n\nV dubnu 2016 se otevřel komplex „Antická Serdika“. Pracovalo na něm asi 100 archeologů a pět architektů. Najdete tu dlážděné římské ulice, šest velkých budov a pozdně středověký kostel. Část je pod skleněnými kopulemi na náměstí Nezávislosti, další část je podzemní, přímo pod bulvárem. Ve stanici Serdika II jsou místo reklam vitríny s archeologickými nálezy, tak se cestou z metra rozhlédněte.\n\nKonstantin Veliký prý o Serdice říkal „Serdika je můj Řím!“.",
+     "photos": [
+      {
+       "u": "/assets/sofie/sof-serdika-1.jpg",
+       "o": "P"
+      }
+     ]
+    },
+    {
+     "name": "Kostelík sv. Petky Samardžijské",
+     "cat": "Památka",
+     "time": "",
+     "desc": "Malý kamenný kostelík zapuštěný pod úroveň ulice v podchodu u metra Serdika, přímo pod obří stalinistickou budovou na Largu.",
+     "fee": "",
+     "tip": "Je hned u výstupu z metra Serdika, nedá se minout.",
+     "web": "",
+     "lat": 42.6975,
+     "lng": 23.3215,
+     "story": "Drobný jednolodní kostel ze 14. století, zasvěcený sv. Petce, bulharské světici z 11. století. Uvnitř jsou zachované cenné fresky. Jméno „Samardžijská“ znamená „sedlářská“, protože kostel patřil cechu sedlářů. Nejlepší na něm je ten kontrast: malá kamenná chaloupka se starou ikonou nad dveřmi a za ní obrovský palác z 50. let."
     },
     {
      "name": "Socha sv. Sofie",
@@ -437,23 +455,23 @@
      "label": "Večer 1. část: Serdika → sv. Sofie → Sveta Nedelja → rotunda → mešita → tržnice → lázně",
      "stops": [
       4,
-      5,
       6,
       7,
       8,
       9,
-      10
+      10,
+      11
      ],
      "mode": "walk"
     },
     {
      "label": "Večer 2. část: lázně → Ruský kostel → divadlo → sv. Sofie → Něvský",
      "stops": [
-      10,
       11,
       12,
       13,
-      14
+      14,
+      15
      ],
      "mode": "walk"
     }
