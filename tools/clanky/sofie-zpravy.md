@@ -56,3 +56,5 @@ Trošku jsem nás navigovala já totiž a mysleli jsme si, že těch 20 minut do
 **11:39** – (poslána nahrávka průvodce z free tour, kvůli hluku zatím nepřepsaná)
 
 **12:21** – Jsme u té rotundy, St George bazilika, byla zrada se dostat dovnitř, musí se projít branou, která vypadá, že se tam nesmí, pak to vyfotím.
+
+**12:25** – Jak je ta závora, tak se jde dovnitř (fotka vchodu k rotundě).

@@ -378,7 +378,7 @@
      "time": "",
      "desc": "Tři obří budovy z 50. let kolem náměstí. Uprostřed bývalý Dům komunistické strany, dnes s nápisem Народно събрание (parlament). Večer jsou fasády nasvícené a před nimi stojí malý kamenný kostelík sv. Petky. Ověřeno 27. 12.",
      "fee": "",
-     "tip": "Rotunda je schovaná ve dvoře za Úřadem prezidenta. Vchod je přes bránu, která vypadá, jako by se tam nesmělo, ale projít se dá (ověřeno 28. 12.).",
+     "tip": "Rotunda je schovaná ve dvoře za Úřadem prezidenta. Vchod je levým obloukem průjezdu, kde je závora: vypadá to, že se tam nesmí, ale pěšky se projít dá (ověřeno 28. 12., viz fotka).",
      "web": "",
      "lat": 42.6976,
      "lng": 23.3236,
@@ -386,6 +386,10 @@
      "photos": [
       {
        "u": "/assets/sofie/sof-rotunda-1.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/sofie/sof-rotunda-vchod.jpg",
        "o": "P"
       },
       {
