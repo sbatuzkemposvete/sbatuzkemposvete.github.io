@@ -350,7 +350,7 @@
      "name": "Katedrála Sveta Nedelja",
      "cat": "Památka",
      "time": "",
-     "desc": "Velká katedrála se zelenými kupolemi. Od Larga a stanice Serdika je na ni krásný výhled a za ní se tyčí zasněžená Vitoša. Ověřeno 27. 12.",
+     "desc": "Velká katedrála se zelenými kupolemi. Od Larga a stanice Serdika je na ni krásný výhled a za ní se tyčí zasněžená Vitoša. Ověřeno 27. 12. Při západu slunce tu nad náměstím a začátkem bulváru Vitoša byly krásné červánky.",
      "fee": "",
      "tip": "Otevřeno do 18:00, tak sem jděte jako první. Nejhezčí fotka je od Larga, s horou v pozadí.",
      "web": "",
@@ -361,6 +361,10 @@
       {
        "u": "/assets/sofie/sof-nedelja-vitosa.jpg",
        "o": "P"
+      },
+      {
+       "u": "/assets/sofie/sof-nedelja-cervanky.jpg",
+       "o": "L"
       }
      ]
     },
