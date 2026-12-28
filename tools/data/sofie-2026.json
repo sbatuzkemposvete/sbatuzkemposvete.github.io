@@ -562,6 +562,24 @@
      ]
     },
     {
+     "name": "Žluté dlažební kostky na bulváru Car Osvoboditel",
+     "cat": "Zajímavost",
+     "time": "",
+     "desc": "Celé náměstí před parlamentem a bulvár Car Osvoboditel jsou vydlážděné žlutými kostkami. Ověřeno 28. 12.",
+     "fee": "zdarma",
+     "tip": "Nejvíc jich je mezi parlamentem, Něvským a bývalým královským palácem.",
+     "web": "",
+     "lat": 42.6955,
+     "lng": 23.326,
+     "photos": [
+      {
+       "u": "/assets/sofie/sof-zlute-kostky.jpg",
+       "o": "P"
+      }
+     ],
+     "story": "Po osvobození v roce 1878 se Sofie stala hlavním městem a starosta Martin Todorov chtěl, aby nejdůležitější ulice vypadaly výjimečně. V letech 1907–1908 proto město dovezlo z Rakouska-Uherska (podle průvodců z Budapešti) zhruba 59 000 m² žlutých keramických kostek. Bulharsko tehdy neumělo takovou dlažbu vyrobit a nebyla levná. Kostky jsou z drceného vápence, který se pak vypaloval. Podle legendy byly svatebním darem pro knížete Ferdinanda od jeho habsburských příbuzných. Dnes jsou chráněné jako kulturní památka, nikdo už je nevyrábí a postupně se drolí. Bulharští vědci se proto snaží vyvinout jejich přesnou náhradu. Bulvár se jmenuje po ruském carovi Alexandru II., zvaném Osvoboditel."
+    },
+    {
      "name": "Ruský kostel sv. Mikuláše",
      "cat": "Památka",
      "time": "",
@@ -676,17 +694,18 @@
       3,
       4,
       5,
-      6
+      6,
+      7
      ],
      "mode": "walk"
     },
     {
      "label": "Pěšky: Ženský trh → muzeum → Sedmi svatých → NDK",
      "stops": [
-      6,
       7,
       8,
-      9
+      9,
+      10
      ],
      "mode": "walk"
     }

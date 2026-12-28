@@ -58,3 +58,5 @@ Trošku jsem nás navigovala já totiž a mysleli jsme si, že těch 20 minut do
 **12:21** – Jsme u té rotundy, St George bazilika, byla zrada se dostat dovnitř, musí se projít branou, která vypadá, že se tam nesmí, pak to vyfotím.
 
 **12:25** – Jak je ta závora, tak se jde dovnitř (fotka vchodu k rotundě).
+
+**12:31** – Přidáme tam zajímavost o těch kostičkách cara Osvoboditele – jsou z Budapešti, speciální kámen atd.
