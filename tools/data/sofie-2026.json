@@ -185,25 +185,73 @@
      "name": "Bojanské jezero",
      "cat": "Příroda",
      "time": "11:15",
-     "desc": "Malé klidné jezírko v bukovém lese nad Bojanou, spíš mokřad než jezero. V zimě bývá zamrzlé a v mlze vypadá až pohádkově.",
+     "desc": "Od kostela se jde dost do kopce lesem, kolem kamenné studánky s pramenem, až k jezeru. Jezero bylo zamrzlé a zasněžené, moc hezké. Postavili jsme tu malého sněhuláka a konečně si užili trochu sněhu. Ověřeno 27. 12.",
      "fee": "zdarma",
-     "tip": "Od kostela pozvolna do kopce po značené stezce. Sportovní boty, může být bláto nebo led.",
+     "tip": "Úsek od kostela k jezeru je to hlavní stoupání, pak už je to příjemné. Sportovní boty, může být sníh a led.",
      "web": "",
      "lat": 42.6358,
      "lng": 23.2693,
-     "story": "Malé jezírko v bukovém lese nad Bojanou. Návštěvníci se shodují, že je to spíš mokřad než opravdové jezero, ale právě v zimě bývá nejhezčí: když zamrzne a leží nad ním mlha, je tu úplné ticho. Cesta od kostela vede pozvolna do kopce lesem po značené stezce."
+     "story": "Malé jezírko v bukovém lese nad Bojanou. Návštěvníci se shodují, že je to spíš mokřad než opravdové jezero, ale právě v zimě bývá nejhezčí: když zamrzne a leží nad ním mlha, je tu úplné ticho. Cesta od kostela vede pozvolna do kopce lesem po značené stezce.",
+     "photos": [
+      {
+       "u": "/assets/sofie/sof-jezero-1.jpg",
+       "o": "L"
+      },
+      {
+       "u": "/assets/sofie/sof-jezero-my.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/sofie/sof-jezero-snehulak.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/sofie/sof-jezero-maru.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/sofie/sof-les-selfie.jpg",
+       "o": "L"
+      },
+      {
+       "u": "/assets/sofie/sof-les-stoupani.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/sofie/sof-les-cesta.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/sofie/sof-les-pramen.jpg",
+       "o": "P"
+      }
+     ]
     },
     {
      "name": "Dragalevský klášter",
      "cat": "Památka",
      "time": "13:00",
-     "desc": "Malý klášter ze 14. století schovaný v lese na úpatí Vitoši, dnes v něm žijí jeptišky.",
+     "desc": "Od jezera už je to příjemná procházka zasněženým lesem, v podstatě po rovince, až ke klášteru. Klášter ze 14. století je schovaný v lese na úpatí Vitoši.",
      "fee": "zdarma",
      "tip": "Otevřeno 8:00–17:00. Zpátky autobusem 66 k metru Vitoša (ověřeno 27. 12.).",
      "web": "",
      "lat": 42.6196,
      "lng": 23.299,
-     "story": "Klášter ze 14. století schovaný v lese na úpatí Vitoši. Z té doby pochází kostel i část fresek; rozšiřovali ho v letech 1818 a 1932. Na konci 19. století sem často jezdil Vasil Levski, bulharský národní hrdina, a klášter mu sloužil jako zázemí pro odbojovou činnost. Dnes v něm žijí jeptišky."
+     "story": "Klášter ze 14. století schovaný v lese na úpatí Vitoši. Z té doby pochází kostel i část fresek; rozšiřovali ho v letech 1818 a 1932. Na konci 19. století sem často jezdil Vasil Levski, bulharský národní hrdina, a klášter mu sloužil jako zázemí pro odbojovou činnost. Dnes v něm žijí jeptišky.",
+     "photos": [
+      {
+       "u": "/assets/sofie/sof-les-snih-1.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/sofie/sof-les-snih-2.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/sofie/sof-les-snih-3.jpg",
+       "o": "P"
+      }
+     ]
     },
     {
      "name": "Pozdní oběd v obchoďáku u metra Vitoša",
