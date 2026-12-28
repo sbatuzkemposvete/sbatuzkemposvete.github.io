@@ -20,3 +20,4 @@
 - Cestou Trabant v parku u carského paláce, Ruský kostel, sv. Sofie (podzemí v pondělí zavřeno → úterý).
 - Konec free tour u Něvského, hrozně vymrzlá; příspěvek jen 5 € (víc hotovosti nebylo) → tip: mít hotovost.
 - Pak univerzita, Kaufland suvenýry, těstoviny k obědu.
+- 28. 12. večer: znovu trh u NDK (poslední den), procházka po Vitoše, pizza do ruky Grab Go Pizza Station za 2,50 € (mega dobrá), tramvají domů 11 min.
