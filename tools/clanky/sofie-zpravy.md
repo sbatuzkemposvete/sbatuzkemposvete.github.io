@@ -78,3 +78,5 @@ Trošku jsem nás navigovala já totiž a mysleli jsme si, že těch 20 minut do
 **18:42** – Došli jsme ještě k tomuhle domku (Sofijská univerzita) a pak už jsme šli na Serdika metro, pro nějaké suvenýrky do toho Kauflandu naproti mešitě, a jeli jsme si dát těstovinky k obědu a najít letenky do Ameriky.
 
 **21:40** – Potom jsme ještě večer znovu jeli na vánoční trhy a pak se prošli po bulváru a jeli tramvají domů (zastávka Bul. Vitosha → přes pl. Vazrazhdane → Ul. Opaltchenska, 11 min). U ní jsme si dali mega dobrou pizzu za 2,5 € (Grab Go Pizza Station Vitosha).
+
+**29. 12. 11:44** – Byla to 13, myslím (tramvaj z Bul. Vitosha na Opalčenskou).
