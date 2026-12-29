@@ -984,6 +984,31 @@
      "story": "Bazilika stojí na východním pohřebišti římské Serdiky a v jejích základech se dochovalo přes 50 hrobek ze 3. až začátku 5. století. Podzemí poprvé prozkoumal v letech 1910–1911 profesor Bogdan Filov. Našel malý martyrion z let 311–313, první kostel na tomto místě, s podlahou z barevných mozaik: v oltáři je scéna Ráje, v lodi panely s různými motivy.\n\nNa místě prvního kostela pak postupně postavili ještě tři další. Ten poslední, ze začátku 6. století, je dnešní bazilika sv. Sofie. Za Druhého bulharského carství to byl metropolitní chrám a ve 14. století po něm dostalo jméno celé město. Za Osmanů z ní byla mešita, v roce 1930 obnovili hlavní oltář a od té doby je znovu pravoslavným kostelem.\n\nU jižní zdi baziliky je Hrob neznámého vojína s věčným plamenem a bronzovým lvem. Na kamenné zdi je vytesaný nápis, volně přeloženo: „Bulharsko, za tebe zemřeli. Jen ty jsi jich byla hodna a oni byli hodni tebe, matko!“"
     },
     {
+     "name": "Oběd v restauraci Divaka (Дивака)",
+     "cat": "Jídlo",
+     "time": "poledne",
+     "desc": "Oblíbená sofijská síť restaurací s bulharskou kuchyní, kousek od bulváru Vitoša. Měli jsme tarator (studená jogurtová polévka s okurkou a koprem), polévku v chlebu a grilované maso zapečené v chlebovém bochníku s bramborami. Ověřeno 29. 12.",
+     "fee": "",
+     "tip": "Polévka v chlebu je jejich specialita. Divaka má v centru víc poboček.",
+     "web": "",
+     "lat": 42.6925,
+     "lng": 23.32,
+     "photos": [
+      {
+       "u": "/assets/sofie/sof-divaka-chlebicek.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/sofie/sof-divaka-polevka.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/sofie/sof-divaka-tarator.jpg",
+       "o": "L"
+      }
+     ]
+    },
+    {
      "name": "Národní archeologické muzeum",
      "cat": "Muzeum",
      "time": "",
@@ -1082,15 +1107,16 @@
       3,
       4,
       5,
-      6
+      6,
+      7
      ],
      "mode": "walk"
     },
     {
      "label": "Trasa: banice na Pirotské → letiště (metrem)",
      "stops": [
-      7,
-      8
+      8,
+      9
      ],
      "mode": "transit"
     }
