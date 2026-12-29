@@ -941,7 +941,7 @@
      "name": "Podzemí baziliky sv. Sofie (nekropole)",
      "cat": "Muzeum",
      "time": "ráno",
-     "desc": "Pod bazilikou, podle které má město jméno, je podzemní muzeum: přes 50 hrobek ze 3.–5. století, jedna s malovanými květinami a ornamenty na stěnách, barevné mozaiky na podlaze a zbytky čtyř starších kostelů. Vchod je zevnitř kostela. V pondělí bylo zavřeno, tak jsme šli v úterý ráno. Ověřeno 29. 12.",
+     "desc": "Pod bazilikou, podle které má město jméno, je podzemní muzeum: přes 50 hrobek ze 3.–5. století, jedna s malovanými květinami a ornamenty na stěnách, barevné mozaiky na podlaze a zbytky čtyř starších kostelů. Vchod je zevnitř kostela. V pondělí bylo zavřeno, tak jsme šli v úterý ráno. Ověřeno 29. 12. Zvenku jsme si ještě obešli baziliku. U její jižní zdi je Hrob neznámého vojína s věčným plamenem.",
      "fee": "cca 4 €",
      "tip": "Listopad–duben út–ne 10:00–17:30, poslední vstup 17:00, v pondělí zavřeno. Květen–říjen denně 10:00–18:00 (podle cedule u vchodu, 29. 12.). Uvnitř schody a místy nerovná podlaha.",
      "web": "",
@@ -967,9 +967,21 @@
       {
        "u": "/assets/sofie/sof-kat-oblouk.jpg",
        "o": "P"
+      },
+      {
+       "u": "/assets/sofie/sof-sofie-namesti.jpg",
+       "o": "L"
+      },
+      {
+       "u": "/assets/sofie/sof-sofie-apsida.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/sofie/sof-plamen.jpg",
+       "o": "P"
       }
      ],
-     "story": "Bazilika stojí na východním pohřebišti římské Serdiky a v jejích základech se dochovalo přes 50 hrobek ze 3. až začátku 5. století. Podzemí poprvé prozkoumal v letech 1910–1911 profesor Bogdan Filov. Našel malý martyrion z let 311–313, první kostel na tomto místě, s podlahou z barevných mozaik: v oltáři je scéna Ráje, v lodi panely s různými motivy.\n\nNa místě prvního kostela pak postupně postavili ještě tři další. Ten poslední, ze začátku 6. století, je dnešní bazilika sv. Sofie. Za Druhého bulharského carství to byl metropolitní chrám a ve 14. století po něm dostalo jméno celé město. Za Osmanů z ní byla mešita, v roce 1930 obnovili hlavní oltář a od té doby je znovu pravoslavným kostelem."
+     "story": "Bazilika stojí na východním pohřebišti římské Serdiky a v jejích základech se dochovalo přes 50 hrobek ze 3. až začátku 5. století. Podzemí poprvé prozkoumal v letech 1910–1911 profesor Bogdan Filov. Našel malý martyrion z let 311–313, první kostel na tomto místě, s podlahou z barevných mozaik: v oltáři je scéna Ráje, v lodi panely s různými motivy.\n\nNa místě prvního kostela pak postupně postavili ještě tři další. Ten poslední, ze začátku 6. století, je dnešní bazilika sv. Sofie. Za Druhého bulharského carství to byl metropolitní chrám a ve 14. století po něm dostalo jméno celé město. Za Osmanů z ní byla mešita, v roce 1930 obnovili hlavní oltář a od té doby je znovu pravoslavným kostelem.\n\nU jižní zdi baziliky je Hrob neznámého vojína s věčným plamenem a bronzovým lvem. Na kamenné zdi je vytesaný nápis, volně přeloženo: „Bulharsko, za tebe zemřeli. Jen ty jsi jich byla hodna a oni byli hodni tebe, matko!“"
     },
     {
      "name": "Národní archeologické muzeum",
