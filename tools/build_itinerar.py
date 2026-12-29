@@ -39,7 +39,7 @@ rate_txt = ", ".join(f'{str(v).replace(".", ",")} Kč za {CUR.get(k, k)}' for k,
 fmt = lambda v: f"{round(v):,}".replace(",", " ") + " Kč"
 mx = max(cats.values()) if cats else 1
 budget_rows = "".join(
-    f'<div class="brow"><span>{E(k)}</span><i style="--w:{v/mx*100:.1f}%"></i><b>{fmt(v/people)}{f' <small class="both">(za oba {fmt(v)})</small>' if b.get("allCats") else ""}</b></div>' for k, v in cats.items())
+    f'<div class="brow"><span>{E(k)}</span><i style="--w:{v/mx*100:.1f}%"></i><b>{fmt(v) if b.get("allCats") else fmt(v/people)}</b></div>' for k, v in cats.items())
 
 # ---------- trasa (přespání) ----------
 stops = []
@@ -155,7 +155,7 @@ page = f'''<!DOCTYPE html>
    <div><b>{ndays}</b><span>dní</span></div>
    <div><b>{nights}</b><span>nocí</span></div>
    <div><b>{len(places)}</b><span>míst</span></div>
-   {f'<div><b>{fmt(total/people)}</b><span>na osobu včetně letenek</span></div>' if total else ''}
+   {(f'<div><b>{fmt(total)}</b><span>celkem za 2 osoby</span></div>' if b.get("allCats") else f'<div><b>{fmt(total/people)}</b><span>na osobu včetně letenek</span></div>') if total else ''}
   </div>
   <div class="print-btns"><button type="button" class="btn print-btn" onclick="document.body.classList.add('print-days');window.print()">⬇ PDF jen s programem po dnech</button><button type="button" class="btn ghost print-btn" onclick="document.body.classList.remove('print-days');window.print()">⬇ PDF celé (i tipy a seznam věcí)</button></div>
   <p class="print-hint">V okně tisku zvol „Uložit jako PDF“. Mapa ani fotky se do souboru nedávají. „Jen s programem“ obsahuje jen dny a místa, podle kterých můžeš chodit.</p>
@@ -199,7 +199,7 @@ page = f'''<!DOCTYPE html>
   {'' if not d.get("practical") else '<div class="ptips">'+"".join(f'<div class="ptip"><b>{E(a)}</b><p>{E(t)}</p></div>' for a,t in d["practical"])+'</div>'}
   {'' if not total else f"""<h2>{"Kolik to bude stát" if d.get("planned") else "Kolik nás to stálo"}</h2>
   <p>{"Odhad na jednu osobu (jedeme dva)" if d.get("planned") else "Skutečná útrata na jednu osobu (byli jsme dva)"}, přepočteno kurzem {rate_txt}.</p>
-  <div class="budget">{budget_rows}<div class="brow total"><span>Celkem na osobu</span><i></i><b>{fmt(total/people)}</b></div>{f'<div class="brow total"><span>Celkem za oba</span><i></i><b>{fmt(total)}</b></div>' if b.get("allCats") else ""}</div>
+  <div class="budget">{budget_rows}{f'<div class="brow total"><span>Celkem za 2 osoby</span><i></i><b>{fmt(total)}</b></div>' if b.get("allCats") else f'<div class="brow total"><span>Celkem na osobu</span><i></i><b>{fmt(total/people)}</b></div>'}</div>
   {f'<p class="small">{E(d["budgetNote"])}</p>' if d.get("budgetNote") else ""}"""}
   <h2>Co sbalit a zařídit</h2>
   <div class="pack">{pack}</div>
