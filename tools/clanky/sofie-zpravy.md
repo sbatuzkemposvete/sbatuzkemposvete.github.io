@@ -86,3 +86,9 @@ Trošku jsem nás navigovala já totiž a mysleli jsme si, že těch 20 minut do
 **13:20** – Ráno jsme byli v těch katakombách a pak na obědě, přemýšlíme co teď, máme 3 hodiny do odletu a jsme v centru. (Pak káva, bez nálady na muzea, plán: Orlov most.)
 
 **17:22** – Vítek poslal fotky z 28. 12. a z katakomb.
+
+**17:24** – Oběd v restauraci Divaka kousek od bulváru (tarator, polévka v chlebu, maso v chlebu).
+
+**17:24** – Pak jsme šli na bulvár pro pohled do suvenýr shopu, poslali ho a sedli si na chvilku do Costy na kávu, protože byla zima.
+
+**17:25** – Pak jsme dojeli k Orlov mostu a šli se projít do toho obřího parku vedle (Borisova zahrada).

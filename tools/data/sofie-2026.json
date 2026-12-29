@@ -933,9 +933,9 @@
   {
    "label": "Den 4",
    "date": "Út 29. 12. 2026",
-   "title": "Parky, socialistické umění a odlet",
+   "title": "Podzemí sv. Sofie, Orlov most, Borisova zahrada a odlet",
    "stay": "",
-   "intro": "Ráno jsme byli v podzemí pod bazilikou sv. Sofie, které mělo v pondělí zavřeno, pak oběd v Divace, pohled domů a káva v Costě na Vitoše. Poslední dopoledne v klidu, a kdyby mrzlo, místo parků jedno z muzeí v centru, která jsou v pondělí zavřená: procházka Doktorskou zahradou a Borisovou zahradou, největším parkem ve městě, a pak Muzeum socialistického umění s parkem plným soch, které po roce 1989 sundali z ulic. Na oběd poslední banice a v 16 h metrem na letiště.",
+   "intro": "Ráno jsme byli v podzemí pod bazilikou sv. Sofie, které mělo v pondělí zavřeno, pak oběd v Divace, pohled domů a káva v Costě na Vitoše. Na muzea jsme neměli náladu, tak jsme dojeli k Orlovu mostu a prošli se Borisovou zahradou. Odtud metrem na letiště.",
    "places": [
     {
      "name": "Podzemí baziliky sv. Sofie (nekropole)",
@@ -1030,81 +1030,46 @@
      ]
     },
     {
-     "name": "Národní archeologické muzeum",
-     "cat": "Muzeum",
-     "time": "",
-     "desc": "Sbírky v bývalé velké mešitě naproti prezidentskému paláci, thrácké zlato a římské sochy. Plán B na zimu, v pondělí je v zimě zavřeno, proto až v úterý.",
-     "fee": "",
-     "tip": "V zimě út–ne 10–17 h",
+     "name": "Orlov most (Orlí most)",
+     "cat": "Památka",
+     "time": "odpoledne",
+     "desc": "Most přes říčku Perlovsku se čtyřmi bronzovými orly na granitových sloupech a litinovým zábradlím s letopočtem 1891. Hned u něj je stanice metra Stadion Vasil Levski. Ověřeno 29. 12.",
+     "fee": "zdarma",
+     "tip": "Od mostu se dá jet metrem rovnou na letiště, nemusíte se vracet do centra.",
      "web": "",
-     "lat": 42.6963,
-     "lng": 23.3246
+     "lat": 42.6919,
+     "lng": 23.3355,
+     "photos": [
+      {
+       "u": "/assets/sofie/sof-orlov-1.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/sofie/sof-orlov-orel.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/sofie/sof-orlov-metro.jpg",
+       "o": "L"
+      }
+     ]
     },
     {
-     "name": "Národní galerie – Palác",
-     "cat": "Muzeum",
-     "time": "",
-     "desc": "Bulharské umění v bývalém královském paláci naproti Národnímu divadlu.",
-     "fee": "",
-     "tip": "Út–ne 10–18 h, v pondělí zavřeno",
-     "web": "",
-     "lat": 42.695,
-     "lng": 23.3255
-    },
-    {
-     "name": "Národní galerie – Kvadrat 500",
-     "cat": "Muzeum",
-     "time": "",
-     "desc": "Druhá část Národní galerie hned u Alexandra Něvského, včetně zahraničního umění.",
-     "fee": "",
-     "tip": "Út–ne 10–18 h, kombinovaná vstupenka s Palácem",
-     "web": "",
-     "lat": 42.6955,
-     "lng": 23.3343
-    },
-    {
-     "name": "Doktorska gradina",
-     "cat": "Město",
-     "time": "",
-     "desc": "Malý park za Národní knihovnou s pomníkem lékařům z rusko-turecké války a kamennými fragmenty z antiky.",
-     "fee": "",
-     "tip": "",
-     "web": "",
-     "lat": 42.6941,
-     "lng": 23.337
-    },
-    {
-     "name": "Borisova gradina",
+     "name": "Borisova zahrada",
      "cat": "Příroda",
      "time": "",
-     "desc": "Největší park v Sofii s alejemi, jezírkem a výhledy na Vitošu.",
+     "desc": "Největší a nejstarší park v Sofii začíná hned za Orlovým mostem. Prošli jsme se alejemi mezi starými stromy, v zimním slunci to byla příjemná poslední procházka. Ověřeno 29. 12.",
      "fee": "",
      "tip": "",
      "web": "",
      "lat": 42.682,
-     "lng": 23.34
-    },
-    {
-     "name": "Muzeum socialistického umění",
-     "cat": "Muzeum",
-     "time": "",
-     "desc": "Sochy Lenina, Dimitrova a dělníků v zahradě a obrazy z doby socialismu uvnitř. Rudá hvězda z budovy Larga je tu taky.",
-     "fee": "",
-     "tip": "Kousek od metra G. M. Dimitrov",
-     "web": "",
-     "lat": 42.6669,
-     "lng": 23.3492
-    },
-    {
-     "name": "Banice na Pirotské",
-     "cat": "Jídlo",
-     "time": "",
-     "desc": "Pěší ulice s pekárnami, kde je ranní banice se sýrem a ajran ta nejlevnější snídaně.",
-     "fee": "",
-     "tip": "",
-     "web": "",
-     "lat": 42.7003,
-     "lng": 23.318
+     "lng": 23.34,
+     "photos": [
+      {
+       "u": "/assets/sofie/sof-borisova.jpg",
+       "o": "P"
+      }
+     ]
     },
     {
      "name": "Letiště Sofie",
@@ -1120,25 +1085,35 @@
    ],
    "routes": [
     {
-     "label": "Trasa pěšky: podzemí sv. Sofie → muzea → parky → Muzeum socialistického umění",
+     "label": "Pěšky: podzemí sv. Sofie → Divaka → káva na Vitoše",
      "stops": [
       0,
       1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8
+      2
      ],
      "mode": "walk"
     },
     {
-     "label": "Trasa: banice na Pirotské → letiště (metrem)",
+     "label": "Káva → Orlov most (metro)",
      "stops": [
-      9,
-      10
+      2,
+      3
+     ],
+     "mode": "transit"
+    },
+    {
+     "label": "Orlov most → Borisova zahrada",
+     "stops": [
+      3,
+      4
+     ],
+     "mode": "walk"
+    },
+    {
+     "label": "Orlov most → letiště (metro)",
+     "stops": [
+      3,
+      5
      ],
      "mode": "transit"
     }
