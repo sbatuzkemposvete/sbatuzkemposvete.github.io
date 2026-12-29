@@ -935,7 +935,7 @@
    "date": "Út 29. 12. 2026",
    "title": "Parky, socialistické umění a odlet",
    "stay": "",
-   "intro": "Ráno jsme byli v podzemí pod bazilikou sv. Sofie, které mělo v pondělí zavřeno. Poslední dopoledne v klidu, a kdyby mrzlo, místo parků jedno z muzeí v centru, která jsou v pondělí zavřená: procházka Doktorskou zahradou a Borisovou zahradou, největším parkem ve městě, a pak Muzeum socialistického umění s parkem plným soch, které po roce 1989 sundali z ulic. Na oběd poslední banice a v 16 h metrem na letiště.",
+   "intro": "Ráno jsme byli v podzemí pod bazilikou sv. Sofie, které mělo v pondělí zavřeno, pak oběd v Divace, pohled domů a káva v Costě na Vitoše. Poslední dopoledne v klidu, a kdyby mrzlo, místo parků jedno z muzeí v centru, která jsou v pondělí zavřená: procházka Doktorskou zahradou a Borisovou zahradou, největším parkem ve městě, a pak Muzeum socialistického umění s parkem plným soch, které po roce 1989 sundali z ulic. Na oběd poslední banice a v 16 h metrem na letiště.",
    "places": [
     {
      "name": "Podzemí baziliky sv. Sofie (nekropole)",
@@ -1005,6 +1005,27 @@
       {
        "u": "/assets/sofie/sof-divaka-tarator.jpg",
        "o": "L"
+      }
+     ]
+    },
+    {
+     "name": "Pohled domů a káva na bulváru Vitoša",
+     "cat": "Město",
+     "time": "odpoledne",
+     "desc": "Na bulváru Vitoša jsme v obchodě se suvenýry koupili pohled s Něvským a hodili ho do žluté poštovní schránky. Pak jsme se šli na chvíli zahřát na kávu do Costy, protože byla zima. Ověřeno 29. 12.",
+     "fee": "",
+     "tip": "Poštovní schránky jsou v Bulharsku žluté s nápisem ПОЩА.",
+     "web": "",
+     "lat": 42.6945,
+     "lng": 23.3208,
+     "photos": [
+      {
+       "u": "/assets/sofie/sof-pohled.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/sofie/sof-costa.jpg",
+       "o": "P"
       }
      ]
     },
@@ -1108,15 +1129,16 @@
       4,
       5,
       6,
-      7
+      7,
+      8
      ],
      "mode": "walk"
     },
     {
      "label": "Trasa: banice na Pirotské → letiště (metrem)",
      "stops": [
-      8,
-      9
+      9,
+      10
      ],
      "mode": "transit"
     }
