@@ -80,3 +80,9 @@ Trošku jsem nás navigovala já totiž a mysleli jsme si, že těch 20 minut do
 **21:40** – Potom jsme ještě večer znovu jeli na vánoční trhy a pak se prošli po bulváru a jeli tramvají domů (zastávka Bul. Vitosha → přes pl. Vazrazhdane → Ul. Opaltchenska, 11 min). U ní jsme si dali mega dobrou pizzu za 2,5 € (Grab Go Pizza Station Vitosha).
 
 **29. 12. 11:44** – Byla to 13, myslím (tramvaj z Bul. Vitosha na Opalčenskou).
+
+## Út 29. 12.
+
+**13:20** – Ráno jsme byli v těch katakombách a pak na obědě, přemýšlíme co teď, máme 3 hodiny do odletu a jsme v centru. (Pak káva, bez nálady na muzea, plán: Orlov most.)
+
+**17:22** – Vítek poslal fotky z 28. 12. a z katakomb.
