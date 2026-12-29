@@ -5,7 +5,7 @@
  "flights": "Čtyři dny po Vánocích: trh u NDK, Bojana a Vitoša, centrum pěšky a parky",
  "intro": "Hned po Vánocích letíme na čtyři dny do Sofie. Místo dlouhého výletu do Rilského kláštera, kde bychom čtyři hodiny proseděli v autobuse, jedeme na Vitošu, která začíná přímo za městem. Jeden den hory, jeden den centrum pěšky, večery na vánočním trhu u NDK a poslední dopoledne parky a socialistické umění.",
  "notes": "Letenky: Wizz Air, tarif Basic. Tam v sobotu 26. 12. ve 12:50 z Prahy (W6 4450), v Sofii v 15:55. Zpátky v úterý 29. 12. v 18:20 (W6 4449), v Praze v 19:30. Za oba jsme zaplatili 3 618 Kč.\nZavazadla: v ceně je jen malé zavazadlo pod sedadlo, 40 × 30 × 20 cm. Pokud nám nebude stačit, přidáme Priority, dokud je to levnější.\nOdbavení: online, jakmile to Wizz umožní, obvykle den před odletem.\nUbytování: Cozy apartment in the historical center of Sofia, 55 m² s kuchyní, asi 1 km od centra, hodnocení 9,3. Za 3 noci pro oba 4 040 Kč, rezervace je nevratná.\nBojanský kostel: lístky se kupují jen na místě, v zimě otevřeno 9:00–17:30.\nVitoša: autobus 66 z metra Vitoša jezdí hlavně o víkendech, proto jedeme v neděli. Do hor teplé a nepromokavé boty.\nVánoční trhy: německý trh v Městském parku letos končí 21. 12. Sofia Christmas Fest u NDK je otevřený do 28. 12., každý den 11–22 h, takže stihneme tři večery.\nPočasí: v prosinci bývá přes den kolem 5 °C a v noci pod nulou.",
- "hero": "",
+ "hero": "/assets/sofie/sof-nedelja-vitosa-snih.jpg",
  "days": [
   {
    "label": "Den 1",
@@ -1136,44 +1136,75 @@
   "days": 4,
   "actual": [
    {
-    "name": "Letenky Wizz Air (zaplaceno)",
+    "name": "Letenky Wizz Air",
     "cat": "Letenky",
     "amount": "3618",
     "cur": "CZK"
    },
    {
-    "name": "Aviva Living by Flat Manager, 3 noci (zaplaceno)",
+    "name": "Aviva Living by Flat Manager, 3 noci",
     "cat": "Ubytování",
-    "amount": "3518",
+    "amount": "3552",
     "cur": "CZK"
    },
    {
-    "name": "Jídlo, 1 000 Kč na osobu a den",
-    "cat": "Jídlo a pití",
-    "amount": "8000",
+    "name": "Auto a benzín",
+    "cat": "Auto a benzín",
+    "amount": "0",
     "cur": "CZK"
    },
    {
-    "name": "MHD a taxi, 500 Kč na osobu",
+    "name": "Doprava (MHD, Bolt)",
     "cat": "Doprava",
-    "amount": "1000",
+    "amount": "404",
     "cur": "CZK"
    },
    {
-    "name": "Vstupy a atrakce, 1 000 Kč na osobu",
+    "name": "Jídlo a pití",
+    "cat": "Jídlo a pití",
+    "amount": "3771",
+    "cur": "CZK"
+   },
+   {
+    "name": "Atrakce a vstupy",
     "cat": "Atrakce a vstupy",
-    "amount": "2000",
+    "amount": "369",
     "cur": "CZK"
    },
    {
-    "name": "Suvenýry a ostatní, 500 Kč na osobu",
+    "name": "Pojištění a doklady",
+    "cat": "Pojištění a doklady",
+    "amount": "0",
+    "cur": "CZK"
+   },
+   {
+    "name": "Suvenýry",
+    "cat": "Suvenýry",
+    "amount": "794",
+    "cur": "CZK"
+   },
+   {
+    "name": "SIM karta",
+    "cat": "SIM karta",
+    "amount": "0",
+    "cur": "CZK"
+   },
+   {
+    "name": "Lékárna",
+    "cat": "Lékárna",
+    "amount": "0",
+    "cur": "CZK"
+   },
+   {
+    "name": "Ostatní",
     "cat": "Ostatní",
-    "amount": "1000",
+    "amount": "0",
     "cur": "CZK"
    }
-  ]
+  ],
+  "allCats": true
  },
- "budgetNote": "Je to odhad, letenky jsou skutečná cena. Do dopravy patří metro, autobusy na Vitošu a Bolt k Bojaně.",
+ "budgetNote": "Skutečně utracené částky za oba dohromady (celkem 12 507 Kč), na osobu 6 254 Kč. Odhad byl 8 550 Kč na osobu, utratili jsme o 27 % méně. Kartou 11 871 Kč, hotově jen 636 Kč.",
  "packing": {
   "groups": [
    {
