@@ -197,8 +197,8 @@ page = f'''<!DOCTYPE html>
   <h2 style="margin-top:0">Praktické tipy</h2>
   {paras(d.get("notes"))}
   {'' if not d.get("practical") else '<div class="ptips">'+"".join(f'<div class="ptip"><b>{E(a)}</b><p>{E(t)}</p></div>' for a,t in d["practical"])+'</div>'}
-  {'' if not total else f"""<h2>{"Kolik to bude stát" if d.get("planned") else "Kolik nás to stálo"}</h2>
-  <p>{"Odhad na jednu osobu (jedeme dva)" if d.get("planned") else "Skutečná útrata na jednu osobu (byli jsme dva)"}, přepočteno kurzem {rate_txt}.</p>
+  {'' if not total else f"""<h2>{"Kolik nás to stálo" if b.get("allCats") else ("Kolik to bude stát" if d.get("planned") else "Kolik nás to stálo")}</h2>
+  {"" if b.get("allCats") else f'<p>' + ("Odhad na jednu osobu (jedeme dva)" if d.get("planned") else "Skutečná útrata na jednu osobu (byli jsme dva)") + f", přepočteno kurzem {rate_txt}.</p>"}
   <div class="budget">{budget_rows}{f'<div class="brow total"><span>Celkem za 2 osoby</span><i></i><b>{fmt(total)}</b></div>' if b.get("allCats") else f'<div class="brow total"><span>Celkem na osobu</span><i></i><b>{fmt(total/people)}</b></div>'}</div>
   {f'<p class="small">{E(d["budgetNote"])}</p>' if d.get("budgetNote") else ""}"""}
   <h2>Co sbalit a zařídit</h2>
