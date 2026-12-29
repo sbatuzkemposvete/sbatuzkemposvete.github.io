@@ -942,7 +942,7 @@
      "cat": "Muzeum",
      "time": "ráno",
      "desc": "Pod bazilikou, podle které má město jméno, je podzemní muzeum: přes 50 hrobek ze 3.–5. století, jedna s malovanými květinami a ornamenty na stěnách, barevné mozaiky na podlaze a zbytky čtyř starších kostelů. Vchod je zevnitř kostela. V pondělí bylo zavřeno, tak jsme šli v úterý ráno. Ověřeno 29. 12. Zvenku jsme si ještě obešli baziliku. U její jižní zdi je Hrob neznámého vojína s věčným plamenem.",
-     "fee": "cca 4 €",
+     "fee": "29. 12. zdarma (akce), jinak podle ceníku na webu muzea",
      "tip": "Listopad–duben út–ne 10:00–17:30, poslední vstup 17:00, v pondělí zavřeno. Květen–říjen denně 10:00–18:00 (podle cedule u vchodu, 29. 12.). Uvnitř schody a místy nerovná podlaha.",
      "web": "",
      "lat": 42.6965,
@@ -987,8 +987,8 @@
      "name": "Oběd v restauraci Divaka (Дивака)",
      "cat": "Jídlo",
      "time": "poledne",
-     "desc": "Oblíbená sofijská síť restaurací s bulharskou kuchyní, kousek od bulváru Vitoša. Měli jsme tarator (studená jogurtová polévka s okurkou a koprem), polévku v chlebu a grilované maso zapečené v chlebovém bochníku s bramborami. Ověřeno 29. 12.",
-     "fee": "",
+     "desc": "Oblíbená sofijská síť restaurací s bulharskou kuchyní, kousek od bulváru Vitoša. Měli jsme tarator (studená jogurtová polévka s okurkou a koprem), polévku v chlebu a grilované maso zapečené v chlebovém bochníku s bramborami. Se dvěma limonádami a velkou vodou jsme zaplatili 28 € za dva. Ověřeno 29. 12.",
+     "fee": "28 € za dva",
      "tip": "Polévka v chlebu je jejich specialita. Divaka má v centru víc poboček.",
      "web": "",
      "lat": 42.6925,
@@ -1075,12 +1075,18 @@
      "name": "Letiště Sofie",
      "cat": "Doprava",
      "time": "",
-     "desc": "",
+     "desc": "Z Orlova mostu (stanice Stadion Vasil Levski) jsme jeli metrem rovnou na letiště, na Terminál 2. Tam jsme přestoupili na bezplatný spojovací autobus na Terminál 1, odkud létá Wizz Air. Na T2 jsme byli ve 14:40 a autobus jel ve 14:45, stihli jsme ho tak akorát. Ověřeno 29. 12.",
      "fee": "",
-     "tip": "V 16 h metrem z centra, odlet 18:20",
+     "tip": "Spojovací autobus T2 → T1 jezdí nonstop, ale ne pořád stejně často: přes den každých 20–30 minut, v noci a pozdě večer jen každých 40 minut (14:45–16:45 po 30 min). Jízdní řád je na fotce, počítejte s ním a nenechávejte to na poslední chvíli.",
      "web": "",
      "lat": 42.6952,
-     "lng": 23.4062
+     "lng": 23.4062,
+     "photos": [
+      {
+       "u": "/assets/sofie/sof-shuttle-jizdni-rad.jpg",
+       "o": "P"
+      }
+     ]
     }
    ],
    "routes": [
@@ -1302,7 +1308,7 @@
   ],
   [
    "Z letiště",
-   "Wizz Air přistává u malého Terminálu 1. Hned před příletovou halou staví bezplatný shuttle bus na Terminál 2 (jezdí asi každou půlhodinu, ověřeno 26. 12.). Od T2 jede modrá linka metra M2 na stanici Serdika v centru asi za 20 minut."
+   "Wizz Air přistává i odlétá z malého Terminálu 1. Mezi T1 a T2 jezdí nonstop bezplatný spojovací autobus, přes den každých 20–30 minut, v noci každých 40 minut (podle cedule na zastávce, 29. 12.). Od T2 jede modrá linka metra M2 na stanici Serdika v centru asi za 20 minut. Při odletu počítejte s čekáním na autobus."
   ],
   [
    "Taxi",

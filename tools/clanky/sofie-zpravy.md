@@ -92,3 +92,5 @@ Trošku jsem nás navigovala já totiž a mysleli jsme si, že těch 20 minut do
 **17:24** – Pak jsme šli na bulvár pro pohled do suvenýr shopu, poslali ho a sedli si na chvilku do Costy na kávu, protože byla zima.
 
 **17:25** – Pak jsme dojeli k Orlov mostu a šli se projít do toho obřího parku vedle (Borisova zahrada).
+
+**17:27** – Vstup do katakomb jsme měli zdarma, nějaká akce dneska, jinak jsou ceny na webu. Oběd byl myslím za 28 € (2 limonády, velká voda a to jídlo). Na letiště metrem rovnou od Orlova mostu a pak spojovacím autobusem T2–T1, stihli jsme ho akorát: ve 14:40 jsme dojeli metrem a ve 14:45 jel.
