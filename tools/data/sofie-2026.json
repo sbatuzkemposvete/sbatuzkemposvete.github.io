@@ -629,6 +629,10 @@
      "lng": 23.3238,
      "photos": [
       {
+       "u": "/assets/sofie/sof-v-prezident.jpg",
+       "o": "P"
+      },
+      {
        "u": "/assets/sofie/sof-prezident-2.jpg",
        "o": "P"
       },
@@ -720,6 +724,10 @@
      "story": "Malý, ale nejbarevnější kostel v Sofii: pět zlatých kopulí, zelená majolikovaná střecha a mozaiky na fasádě. Stavěli ho ruští dělníci v letech 1907–1914 pro ruskou komunitu ve městě, na místě mešity zbořené v roce 1882. Projekt navrhl petrohradský architekt Michail Preobraženskij ve stylu moskevských kostelů ze 17. století.\n\nJmenuje se po sv. Mikuláši Divotvorci, patronovi tehdejšího cara Mikuláše II., který kostelu daroval zvony. Interiér maloval tým Vasilije Perminova, stejný, který maloval Alexandra Něvského.",
      "photos": [
       {
+       "u": "/assets/sofie/sof-v-rusky.jpg",
+       "o": "P"
+      },
+      {
        "u": "/assets/sofie/sof-rusky-1.jpg",
        "o": "P"
       },
@@ -752,6 +760,10 @@
       {
        "u": "/assets/sofie/sof-lev.jpg",
        "o": "P"
+      },
+      {
+       "u": "/assets/sofie/sof-v-greetings.jpg",
+       "o": "P"
       }
      ]
     },
@@ -759,7 +771,7 @@
      "name": "Katedrála Alexandra Něvského",
      "cat": "Památka",
      "time": "",
-     "desc": "Symbol Sofie se zlatými kupolemi, postavená na památku ruských vojáků. Tady free tour skončila. Na konci se průvodcům dává dobrovolný příspěvek, my jsme měli v hotovosti jen 5 €, tak jsme dali ty. Ověřeno 28. 12.",
+     "desc": "Symbol Sofie se zlatými kupolemi, postavená na památku ruských vojáků. Dovnitř se dá zdarma: tma, fresky a obří zlaté lustry se svíčkami. Tady free tour skončila. Na konci se průvodcům dává dobrovolný příspěvek, my jsme měli v hotovosti jen 5 €, tak jsme dali ty. Ověřeno 28. 12.",
      "fee": "zdarma",
      "tip": "Na free tour si vezměte hotovost na příspěvek. A teplé oblečení: prohlídka trvá přes dvě hodiny venku a v prosinci se pořádně vymrzne.",
      "web": "",
@@ -767,6 +779,26 @@
      "lng": 23.3328,
      "story": "Symbol Sofie i celého Bulharska a největší katedrála na Balkáně. Vejde se do ní 5 000 lidí a patří mezi 50 největších křesťanských kostelů na světě. O stavbě rozhodl parlament v roce 1880, základní kámen položili v roce 1882 na tehdy nejvyšším místě Sofie, ale většina se postavila až v letech 1904–1912. Vysvěcená byla v roce 1924.\n\nJe poděkováním asi 200 000 ruským vojákům, kteří padli ve válce 1877–78, po níž se Bulharsko osvobodilo od Osmanů. Jmenuje se po ruském knížeti Alexandru Něvském ze 13. století, nebeském patronovi cara Alexandra II., osvoboditele. Navrhl ji ruský architekt Alexandr Pomerancev v neobyzantském stylu. Zlatá hlavní kupole je vysoká 45 metrů a zvonice přes 50 metrů. Kolem hlavní kupole je zevnitř tenkými zlatými písmeny napsaný Otčenáš, tak se uvnitř podívejte nahoru.",
      "photos": [
+      {
+       "u": "/assets/sofie/sof-v-nevsky-maru.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/sofie/sof-v-nevsky.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/sofie/sof-v-nevsky-in-1.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/sofie/sof-v-nevsky-in-2.jpg",
+       "o": "L"
+      },
+      {
+       "u": "/assets/sofie/sof-v-nevsky-in-3.jpg",
+       "o": "P"
+      },
       {
        "u": "/assets/sofie/sof-nevsky-1.jpg",
        "o": "P"
@@ -818,12 +850,22 @@
      "name": "Sofia Christmas Fest u NDK",
      "cat": "Jídlo",
      "time": "",
-     "desc": "Vánoční městečko v parku před obří budovou Národního paláce kultury z roku 1981: přes 90 stánků, svařák, farmářské domečky a kluziště. Večer jsme se sem vrátili ještě jednou, byl to poslední den trhu. Ověřeno 28. 12.",
+     "desc": "Vánoční městečko v parku před obří budovou Národního paláce kultury z roku 1981: přes 90 stánků, svařák, farmářské domečky a kluziště. Večer jsme se sem vrátili ještě jednou, byl to poslední den trhu. Ověřeno 28. 12. Na rozloučenou trdelník s čokoládou.",
      "fee": "zdarma",
      "tip": "Poslední večer trhu, 28. 12. končí",
      "web": "",
      "lat": 42.6847,
-     "lng": 23.319
+     "lng": 23.319,
+     "photos": [
+      {
+       "u": "/assets/sofie/sof-v-ndk-brana.jpg",
+       "o": "P"
+      },
+      {
+       "u": "/assets/sofie/sof-v-ndk-trdelnik.jpg",
+       "o": "P"
+      }
+     ]
     },
     {
      "name": "Grab Go Pizza Station Vitosha",
