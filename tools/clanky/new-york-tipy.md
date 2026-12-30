@@ -2,7 +2,7 @@
 
 ## Naše přání
 - **NHL NE** – na hokej nechceme.
-- **Vítek:** originální Coca-Cola z čepu („fountain Coke“) s vanilkovou zmrzlinou = **Coke float**. Najít klasický soda fountain / diner, kde ho dělají (ověřit před cestou).
+- **Vítek:** originální Coca-Cola s vanilkovou zmrzlinou (Coke float) → **Lexington Candy Shop**, 1226 Lexington Ave / roh 83rd St, Upper East Side (metro 4, 5, 6; 3 bloky od Metropolitního muzea). Luncheonette od 1925, colu míchají ručně ze sirupu a sodovky, na přání kopeček vanilkové zmrzliny. Mají i egg cream a milkshaky. Jen snídaně a obědy – ověřit otevírací dobu. Hodí se ke dni Central Park / Met. (tip z videa Homeworthy, 8. 3. 2025)
 
 ## Z itineráře S Nikol na cestách (snikolnacestach.com, 7 dní)
 - Den 1: přílet JFK, (NHL New Jersey Devils – pro nás vynechat)
